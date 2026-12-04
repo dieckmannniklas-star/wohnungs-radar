@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:00:59+01:00",
+ "updated": "2026-12-05T00:35:39+01:00",
  "filter": {
   "min_rooms": 4.5,
   "max_rent": 4000,
@@ -31,7 +31,7 @@
    "lng": 8.480142474727,
    "extKey": "flatfox:86608522",
    "firstSeen": "2026-12-04T15:00:59+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -56,7 +56,7 @@
    "lng": 8.545382477725,
    "extKey": "flatfox:86604172",
    "firstSeen": "2026-12-04T15:00:59+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -81,7 +81,7 @@
    "lng": 8.551394782388,
    "extKey": "flatfox:86606830",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -106,7 +106,7 @@
    "lng": 8.557975782384,
    "extKey": "flatfox:86605096",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -131,7 +131,7 @@
    "lng": 8.497517782389,
    "extKey": "flatfox:86603979",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -156,7 +156,7 @@
    "lng": 8.597397,
    "approx": true,
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -181,7 +181,7 @@
    "lng": 8.497321101154,
    "extKey": "flatfox:86488547",
    "firstSeen": "2026-12-02T23:09:24+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -231,7 +231,7 @@
    "lng": 8.541404604889,
    "extKey": "flatfox:86598450",
    "firstSeen": "2026-12-02T00:16:24+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -282,7 +282,7 @@
    "lng": 8.523748604886,
    "extKey": "flatfox:86596434",
    "firstSeen": "2026-12-02T00:16:24+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -359,7 +359,7 @@
    "lng": 8.513162104728,
    "extKey": "flatfox:86593994",
    "firstSeen": "2026-12-01T04:16:09+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -410,7 +410,7 @@
    "lng": 8.5205,
    "approx": true,
    "firstSeen": "2026-11-29T23:57:39+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -435,7 +435,7 @@
    "lng": 8.522052223995,
    "extKey": "flatfox:86587738",
    "firstSeen": "2026-11-27T22:42:35+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -460,7 +460,7 @@
    "lng": 8.528621592012,
    "extKey": "flatfox:86586698",
    "firstSeen": "2026-11-27T10:09:48+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -535,7 +535,7 @@
    "lng": 8.524811491985,
    "extKey": "flatfox:86580890",
    "firstSeen": "2026-11-26T10:00:11+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -560,7 +560,7 @@
    "lng": 8.531944190209,
    "extKey": "flatfox:86580499",
    "firstSeen": "2026-11-26T01:45:00+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -635,7 +635,7 @@
    "lng": 8.516201181682,
    "extKey": "flatfox:86577979",
    "firstSeen": "2026-11-25T04:49:24+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -660,7 +660,7 @@
    "lng": 8.527155212203,
    "extKey": "flatfox:86576721",
    "firstSeen": "2026-11-24T20:47:12+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -685,7 +685,7 @@
    "lng": 8.529430212206,
    "extKey": "flatfox:86576651",
    "firstSeen": "2026-11-24T20:47:12+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -761,8 +761,8 @@
    "lng": 8.504771911141,
    "extKey": "flatfox:86551471",
    "firstSeen": "2026-11-23T21:38:40+01:00",
-   "lastSeen": "2026-12-01T04:16:09+01:00",
-   "status": "weg",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
+   "status": "aktiv",
    "goneSince": "2026-12-02T00:16:24+01:00"
   },
   {
@@ -813,7 +813,7 @@
    "lng": 8.530201262271,
    "extKey": "flatfox:86565548",
    "firstSeen": "2026-11-22T23:10:07+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -861,7 +861,7 @@
    "lat": 47.424104742425,
    "lng": 8.522524609882,
    "firstSeen": "2026-11-21T14:06:03+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "extKey": "flatfox:86599379"
   },
@@ -913,7 +913,7 @@
    "lng": 8.541352474721,
    "extKey": "flatfox:86608776",
    "firstSeen": "2026-11-20T08:50:29+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -988,7 +988,7 @@
    "lng": 8.531935124673,
    "extKey": "flatfox:86553814",
    "firstSeen": "2026-11-18T18:38:48+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1013,7 +1013,7 @@
    "lng": 8.557242324821,
    "extKey": "flatfox:86552527",
    "firstSeen": "2026-11-18T00:43:22+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1038,7 +1038,7 @@
    "lng": 8.502162323825,
    "extKey": "flatfox:86548911",
    "firstSeen": "2026-11-18T00:43:22+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1087,7 +1087,7 @@
    "lng": 8.510864769589,
    "extKey": "flatfox:86530289",
    "firstSeen": "2026-11-17T14:56:13+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1311,7 +1311,7 @@
    "lng": 8.514702101181,
    "extKey": "flatfox:86484709",
    "firstSeen": "2026-11-16T08:22:43+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1387,7 +1387,7 @@
    "lng": 8.480952101395,
    "extKey": "flatfox:86444824",
    "firstSeen": "2026-11-14T02:07:28+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1438,7 +1438,7 @@
    "lng": 8.512472101393,
    "extKey": "flatfox:86184140",
    "firstSeen": "2026-11-14T02:07:28+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1514,7 +1514,7 @@
    "lng": 8.561379,
    "approx": true,
    "firstSeen": "2026-11-12T23:31:10+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -1874,7 +1874,7 @@
    "lng": 8.493931034517,
    "extKey": "flatfox:86445646",
    "firstSeen": "2026-11-10T14:55:43+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-12-02T00:16:24+01:00"
   },
@@ -2158,7 +2158,7 @@
    "lng": 8.487007,
    "approx": true,
    "firstSeen": "2026-11-09T14:59:44+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2210,7 +2210,7 @@
    "lng": 8.479301996918,
    "extKey": "flatfox:86524767",
    "firstSeen": "2026-11-08T22:21:42+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2287,7 +2287,7 @@
    "lng": 8.590653212209,
    "extKey": "flatfox:86576008",
    "firstSeen": "2026-11-07T22:20:56+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2338,7 +2338,7 @@
    "lng": 8.559831021549,
    "extKey": "flatfox:86519570",
    "firstSeen": "2026-11-07T22:20:56+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2440,7 +2440,7 @@
    "lng": 8.503422371561,
    "extKey": "flatfox:86521472",
    "firstSeen": "2026-11-06T14:56:53+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2489,7 +2489,7 @@
    "lat": 47.406158,
    "lng": 8.485854,
    "firstSeen": "2026-11-06T10:44:26+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2615,7 +2615,7 @@
    "lng": 8.520491611833,
    "extKey": "flatfox:86518928",
    "firstSeen": "2026-11-05T18:42:51+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2743,7 +2743,7 @@
    "lng": 8.543517454862,
    "extKey": "flatfox:86507239",
    "firstSeen": "2026-11-05T15:00:46+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -2819,7 +2819,7 @@
    "lng": 8.499215,
    "extKey": "flatfox:86481767",
    "firstSeen": "2026-11-03T18:36:24+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-11T10:43:05+01:00"
   },
@@ -2896,7 +2896,7 @@
    "lng": 8.507311101158,
    "extKey": "flatfox:86603317",
    "firstSeen": "2026-11-02T18:40:30+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-14T02:07:28+01:00"
   },
@@ -2997,7 +2997,7 @@
    "lng": 8.50045,
    "approx": true,
    "firstSeen": "2026-11-01T14:34:18+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3098,7 +3098,7 @@
    "lng": 8.546857121956,
    "extKey": "flatfox:86504134",
    "firstSeen": "2026-10-31T14:32:59+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3225,7 +3225,7 @@
    "lat": 47.382198,
    "lng": 8.485725,
    "firstSeen": "2026-10-31T02:45:08+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3275,7 +3275,7 @@
    "lng": 8.5407274,
    "extKey": "flatfox:86455386",
    "firstSeen": "2026-10-30T22:21:30+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-18T09:02:38+01:00"
   },
@@ -3327,7 +3327,7 @@
    "lng": 8.4849548,
    "extKey": "flatfox:86213807",
    "firstSeen": "2026-10-30T18:28:44+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-10T10:39:19+01:00"
   },
@@ -3403,7 +3403,7 @@
    "lng": 8.532646,
    "approx": true,
    "firstSeen": "2026-10-30T14:46:52+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3428,7 +3428,7 @@
    "lng": 8.543152,
    "approx": true,
    "firstSeen": "2026-10-30T14:46:52+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3531,7 +3531,7 @@
    "lng": 8.516177,
    "extKey": "flatfox:86484907",
    "firstSeen": "2026-10-30T10:36:01+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-20T18:22:14+01:00"
   },
@@ -3682,7 +3682,7 @@
    "lat": 47.3239347,
    "lng": 8.5094767,
    "firstSeen": "2026-10-28T14:43:39+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3707,33 +3707,8 @@
    "lng": 8.4965654,
    "extKey": "flatfox:86479097",
    "firstSeen": "2026-10-28T10:36:04+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
-  },
-  {
-   "id": "buchholzstrasse-167-8053-4-5",
-   "kind": "markt",
-   "coop": "",
-   "source": "ImmoStreet",
-   "address": "Buchholzstrasse 167",
-   "zip": 8053,
-   "quartier": "Zürich",
-   "rooms": 4.5,
-   "rent": 3250.0,
-   "rentType": "brutto",
-   "area": 100.0,
-   "moveIn": "",
-   "temporary": false,
-   "tempHint": "",
-   "tempV": 3,
-   "url": "https://www.homegate.ch/mieten/4003571843",
-   "note": "",
-   "lat": 47.35913289316519,
-   "lng": 8.602871154611819,
-   "firstSeen": "2026-10-27T22:21:28+01:00",
-   "lastSeen": "2026-11-04T18:38:28+01:00",
-   "status": "weg",
-   "goneSince": "2026-11-04T22:34:23+01:00"
   },
   {
    "id": "im-mittelleimbach-1-8041-4-5",
@@ -3832,7 +3807,7 @@
    "lng": 8.560142094578,
    "extKey": "flatfox:86447202",
    "firstSeen": "2026-10-26T18:29:03+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3857,7 +3832,7 @@
    "lng": 8.514722104706,
    "extKey": "flatfox:86545359",
    "firstSeen": "2026-10-26T16:09:53+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3882,7 +3857,7 @@
    "lng": 8.536712261852,
    "extKey": "flatfox:86484613",
    "firstSeen": "2026-10-26T16:09:53+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -3907,7 +3882,7 @@
    "lng": 8.475772261851,
    "extKey": "flatfox:86443155",
    "firstSeen": "2026-10-26T16:09:53+01:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-02T22:28:41+01:00"
   },
@@ -4083,7 +4058,7 @@
    "lng": 8.550671984738,
    "extKey": "flatfox:86472164",
    "firstSeen": "2026-10-21T19:28:47+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4333,7 +4308,7 @@
    "lng": 8.532462001507,
    "extKey": "flatfox:86466116",
    "firstSeen": "2026-10-19T23:14:34+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-10-27T22:21:28+01:00"
   },
@@ -4382,7 +4357,7 @@
    "lng": 8.5205,
    "approx": true,
    "firstSeen": "2026-10-19T07:20:51+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4433,7 +4408,7 @@
    "lng": 8.478903202289,
    "extKey": "flatfox:86462741",
    "firstSeen": "2026-10-18T19:10:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4508,7 +4483,7 @@
    "lng": 8.490588992302,
    "extKey": "flatfox:86461299",
    "firstSeen": "2026-10-17T15:19:28+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4684,7 +4659,7 @@
    "lng": 8.520051588638,
    "extKey": "flatfox:86358300",
    "firstSeen": "2026-10-15T10:51:05+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4760,7 +4735,7 @@
    "lng": 8.497051602559,
    "extKey": "flatfox:86451008",
    "firstSeen": "2026-10-14T11:18:03+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4862,7 +4837,7 @@
    "lng": 8.52337,
    "approx": true,
    "firstSeen": "2026-10-13T15:13:19+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv"
   },
   {
@@ -4939,7 +4914,7 @@
    "lng": 8.493632101331,
    "extKey": "flatfox:86561356",
    "firstSeen": "2026-10-12T23:04:19+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "goneSince": "2026-10-27T22:21:28+01:00"
   },
@@ -5085,7 +5060,7 @@
    "lat": 47.4104182,
    "lng": 8.5471114,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5109,7 +5084,7 @@
    "lat": 47.369832,
    "lng": 8.5184801,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5208,7 +5183,7 @@
    "lat": 47.3239196,
    "lng": 8.5098239,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5281,7 +5256,7 @@
    "lat": 47.3402761,
    "lng": 8.5212368,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5331,7 +5306,7 @@
    "lat": 47.373064133719,
    "lng": 8.564772261771,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "…Befristet: Grosszügige 5-Zimmerwohnung an exklusiver Lage i…",
    "tempV": 3,
@@ -5380,7 +5355,7 @@
    "lat": 47.407875201205,
    "lng": 8.552451641023,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5657,7 +5632,7 @@
    "lng": 8.53752,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5732,7 +5707,7 @@
    "lng": 8.50045,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5757,7 +5732,7 @@
    "lng": 8.490266,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5909,7 +5884,7 @@
    "lng": 8.508303,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5934,7 +5909,7 @@
    "lng": 8.541609,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5982,7 +5957,7 @@
    "note": "",
    "extKey": "flatfox:86448309",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.385144201718,
    "lng": 8.480958371823,
@@ -6007,7 +5982,7 @@
    "note": "",
    "extKey": "flatfox:86429045",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.371254201182,
    "lng": 8.525932212148,
@@ -6032,7 +6007,7 @@
    "note": "",
    "extKey": "flatfox:86595592",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.404404737415,
    "lng": 8.497042104722,
@@ -6084,7 +6059,7 @@
    "note": "",
    "extKey": "flatfox:86479921",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.380721722065,
    "lng": 8.517321181686,
@@ -6187,7 +6162,7 @@
    "note": "",
    "extKey": "flatfox:86406914",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.383231721833,
    "lng": 8.501051494726,
@@ -6213,7 +6188,7 @@
    "note": "",
    "extKey": "flatfox:86394134",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.356614201182,
    "lng": 8.592272212141,
@@ -6238,7 +6213,7 @@
    "note": "",
    "extKey": "flatfox:86599681",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.334284742425,
    "lng": 8.512474609889,
@@ -6290,7 +6265,7 @@
    "note": "",
    "extKey": "flatfox:86599690",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.423231721902,
    "lng": 8.542291101152,
@@ -6392,7 +6367,7 @@
    "note": "",
    "extKey": "flatfox:86357917",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.403334201182,
    "lng": 8.582932212146,
@@ -6417,7 +6392,7 @@
    "note": "",
    "extKey": "flatfox:86521639",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.386981721699,
    "lng": 8.473912371561,
@@ -6443,7 +6418,7 @@
    "note": "",
    "extKey": "flatfox:86311503",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.426128201186,
    "lng": 8.504762212144,
@@ -6494,7 +6469,7 @@
    "note": "",
    "extKey": "flatfox:86458717",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.382685201891,
    "lng": 8.598481814662,
@@ -6519,7 +6494,7 @@
    "note": "",
    "extKey": "flatfox:86527598",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-04T15:00:59+01:00",
+   "lastSeen": "2026-12-05T00:35:39+01:00",
    "status": "aktiv",
    "lat": 47.403331722143,
    "lng": 8.582935445825,
@@ -6534,7 +6509,7 @@
    "status": "nichts Passendes",
    "hash": "67ac8fc57d07bc179d64385becb08e8c6a413c2c9626a53accccdc8383efa4c1",
    "lastChange": "2026-12-04T02:30:34+01:00",
-   "checked": "2026-12-04T14:58:19+01:00",
+   "checked": "2026-12-05T00:32:46+01:00",
    "lines": {
     "0bea49de4995": "alt",
     "4751b82f8669": "alt",
@@ -6565,7 +6540,7 @@
    "status": "keine freien Wohnungen",
    "hash": "a1f86016056058576171a67543f05e31b057e65d9fa5b3b5f448be892ebb7c90",
    "lastChange": "2026-11-02T02:47:57+01:00",
-   "checked": "2026-12-04T14:58:21+01:00",
+   "checked": "2026-12-05T00:32:49+01:00",
    "lines": {
     "9a8b296e1db2": "alt",
     "de9f20f6bebc": "alt",
@@ -6580,7 +6555,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8636e5f9bce3bed67a3c70db2e8fdf6055a4dfa5ee52f40ed16ebdbedc9c6e7c",
    "lastChange": "2026-10-15T10:47:05+02:00",
-   "checked": "2026-12-04T14:58:23+01:00",
+   "checked": "2026-12-05T00:32:51+01:00",
    "lines": {
     "4733bfff5fbd": "alt",
     "70d3c996b21e": "alt"
@@ -6593,7 +6568,7 @@
    "status": "keine freien Wohnungen",
    "hash": "e891c509c27e168d4a0ec260097f35813c7364189253297294f55d4ee78201cf",
    "lastChange": "2026-10-15T10:47:08+02:00",
-   "checked": "2026-12-04T14:58:25+01:00",
+   "checked": "2026-12-05T00:32:53+01:00",
    "lines": {
     "9ab66be9ab20": "alt",
     "0c0322cdc6d3": "alt"
@@ -6606,7 +6581,7 @@
    "status": "Fehler",
    "hash": null,
    "lastChange": "2026-10-26T16:07:12+01:00",
-   "checked": "2026-12-04T14:58:28+01:00",
+   "checked": "2026-12-05T00:32:56+01:00",
    "error": "HTTPError"
   },
   "https://www.bonlieu.ch/der-bonlieuwohnbereich.html": {
@@ -6615,7 +6590,7 @@
    "status": "nichts Passendes",
    "hash": "b7fe5fc58859cf75b351739987864535dab180bcc61f41677aca0b9d05b4375d",
    "lastChange": "2026-10-15T10:47:12+02:00",
-   "checked": "2026-12-04T14:58:33+01:00",
+   "checked": "2026-12-05T00:33:01+01:00",
    "lines": {
     "25225ca7ca5d": "alt",
     "dd2f4c3dfaad": "alt",
@@ -6645,7 +6620,7 @@
    "status": "nichts Passendes",
    "hash": "52be75f12914696bb879a6a5a09797d01290f68a2313cb24e3589985206ae453",
    "lastChange": "2026-11-02T02:48:09+01:00",
-   "checked": "2026-12-04T14:58:35+01:00",
+   "checked": "2026-12-05T00:33:04+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6655,7 +6630,7 @@
    "status": "nichts Passendes",
    "hash": "66ba1de4b8dd126735c31b57cd88f64a0f78378eeb8cfee9aa90f20871f6568e",
    "lastChange": null,
-   "checked": "2026-12-04T14:58:37+01:00",
+   "checked": "2026-12-05T00:33:06+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6665,7 +6640,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8ad6a57e86a7e8517609d5d4a2c6c7721ecfcefc48fc174795b8e3640edb8c62",
    "lastChange": null,
-   "checked": "2026-12-04T14:58:39+01:00",
+   "checked": "2026-12-05T00:33:08+01:00",
    "lines": {
     "eea77c03bd1c": "alt",
     "6960f8197515": "alt"
@@ -6678,7 +6653,7 @@
    "status": "nichts Passendes",
    "hash": "d356459c1989b07b2d64da3b4ae110603977c82bbd1d374f531295a425ca4f23",
    "lastChange": "2026-10-15T10:47:20+02:00",
-   "checked": "2026-12-04T14:58:40+01:00",
+   "checked": "2026-12-05T00:33:10+01:00",
    "lines": {
     "976a36a4a812": "alt",
     "e186f079a2bd": "alt"
@@ -6691,7 +6666,7 @@
    "status": "nichts Passendes",
    "hash": "e8bdd5c81705cf3da61acdc991cc001ea32c5939ffb9dd34ffb2ff272ff430c8",
    "lastChange": "2026-10-15T10:47:21+02:00",
-   "checked": "2026-12-04T14:58:42+01:00",
+   "checked": "2026-12-05T00:33:12+01:00",
    "lines": {
     "df6f32246572": "alt",
     "0a32fdb9052b": "alt"
@@ -6704,7 +6679,7 @@
    "status": "keine freien Wohnungen",
    "hash": "df995d11328dbb5558b81d0a94f9639e38b1e4198867771b04174c14660d253f",
    "lastChange": "2026-11-06T10:41:58+01:00",
-   "checked": "2026-12-04T14:58:44+01:00",
+   "checked": "2026-12-05T00:33:13+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6714,7 +6689,7 @@
    "status": "nichts Passendes",
    "hash": "655540b1ad63076fd2bb542d1b5e2310c1f13281f06458c3fdccbaa44a960e1b",
    "lastChange": "2026-10-15T10:47:26+02:00",
-   "checked": "2026-12-04T14:58:46+01:00",
+   "checked": "2026-12-05T00:33:15+01:00",
    "lines": {
     "35de5e52d57b": "alt",
     "2adb9e142996": "alt",
@@ -6728,7 +6703,7 @@
    "status": "nichts Passendes",
    "hash": "9f3412fb3bb6ee6cdad519aa380fece0a1c768e205466906bca11f9da49a09c6",
    "lastChange": null,
-   "checked": "2026-12-04T14:58:47+01:00",
+   "checked": "2026-12-05T00:33:17+01:00",
    "lines": {
     "b55e8cf06743": "alt",
     "414c07820e66": "alt",
@@ -6756,7 +6731,7 @@
    "status": "keine freien Wohnungen",
    "hash": "6dd764c11ab4591cfc8f5ab3ca061cf8b41cb73c2bc45d35ed38a0f0abfaed58",
    "lastChange": null,
-   "checked": "2026-12-04T14:58:49+01:00",
+   "checked": "2026-12-05T00:33:19+01:00",
    "lines": {
     "115f3f7fb43a": "alt",
     "9d7cffa5dc29": "alt",
@@ -6777,7 +6752,7 @@
    "status": "nichts Passendes",
    "hash": "459b20a1b8d232b0d9d241bdfbb208a6958dee0edfa74a2c6172faecc6228e2d",
    "lastChange": "2026-11-18T18:36:30+01:00",
-   "checked": "2026-12-04T14:58:51+01:00",
+   "checked": "2026-12-05T00:33:21+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6787,7 +6762,7 @@
    "status": "nichts Passendes",
    "hash": "983e189e0d0388826212cbbef042458f3d5a2b4ffe8e90f869cdc9cde99cbabf",
    "lastChange": "2026-11-25T16:00:31+01:00",
-   "checked": "2026-12-04T14:58:53+01:00",
+   "checked": "2026-12-05T00:33:23+01:00",
    "lines": {
     "36ee0105370f": "alt",
     "38a2c9290a51": "2026-11-25T16:00:31+01:00",
@@ -6804,7 +6779,7 @@
    "status": "nichts Passendes",
    "hash": "f87020caf36831b8596d1e1cf3c04f40a3e58bf84ece37dba63368b4f14c9299",
    "lastChange": null,
-   "checked": "2026-12-04T14:58:55+01:00",
+   "checked": "2026-12-05T00:33:25+01:00",
    "lines": {
     "09291ea72cb9": "alt",
     "303e379d0852": "alt"
@@ -6817,7 +6792,7 @@
    "status": "nichts Passendes",
    "hash": "d2b15664c0b9e4f527e5f1174eb0d348e3743bc6c3f894154de470063e5933a5",
    "lastChange": "2026-11-02T02:48:32+01:00",
-   "checked": "2026-12-04T14:59:00+01:00",
+   "checked": "2026-12-05T00:33:28+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6827,7 +6802,7 @@
    "status": "keine freien Wohnungen",
    "hash": "cb50b73a3d5f01ebbba3e6d0325eda36d9e0ece11d0d6e2e638ad27519e8839b",
    "lastChange": "2026-10-15T10:47:43+02:00",
-   "checked": "2026-12-04T14:59:02+01:00",
+   "checked": "2026-12-05T00:33:31+01:00",
    "lines": {
     "98526688aaf1": "alt"
    },
@@ -6839,7 +6814,7 @@
    "status": "nichts Passendes",
    "hash": "e1aece064bf0898450403b1c46afe7984f8f0826b36074bb28afae594bb62105",
    "lastChange": "2026-10-15T10:47:44+02:00",
-   "checked": "2026-12-04T14:59:05+01:00",
+   "checked": "2026-12-05T00:33:34+01:00",
    "lines": {
     "416db05b9778": "alt",
     "43e98d8f625d": "alt",
@@ -6893,7 +6868,7 @@
    "status": "nichts Passendes",
    "hash": "f0ded95805748e60f5928ba1ad8e57c4be8b51b9c2b94d8ad16125b9d2d94fd8",
    "lastChange": "2026-12-04T14:59:09+01:00",
-   "checked": "2026-12-04T14:59:06+01:00",
+   "checked": "2026-12-05T00:33:36+01:00",
    "lines": {
     "a29e9df9102f": "alt",
     "12958643867f": "alt",
@@ -6910,7 +6885,7 @@
    "status": "nichts Passendes",
    "hash": "190e9b97bb04cfe20d9bae235650fd99f0019bacf45feba5b8c1aecbb612f9d4",
    "lastChange": "2026-10-15T10:47:48+02:00",
-   "checked": "2026-12-04T14:59:10+01:00",
+   "checked": "2026-12-05T00:33:39+01:00",
    "lines": {
     "bdfbc93c8d8b": "alt",
     "89991f82f8bd": "alt",
@@ -6925,7 +6900,7 @@
    "status": "nichts Passendes",
    "hash": "b79d586ee16ec23a9a63eb5276d94fed607b76684f901c0dca70b72e2aa8eabd",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:12+01:00",
+   "checked": "2026-12-05T00:33:41+01:00",
    "lines": {
     "42fb9319af9c": "alt",
     "928f2ee3b43b": "alt",
@@ -6945,7 +6920,7 @@
    "status": "nichts Passendes",
    "hash": "6c72409ed15b9b007157f389755a2dbedfbfc81b77552f8d883d14a881f6bbd5",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:13+01:00",
+   "checked": "2026-12-05T00:33:42+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6955,7 +6930,7 @@
    "status": "nichts Passendes",
    "hash": "213133645dec0e209327058d453c183a4bc0c8ca29e47ed52ee7777c9c8de70d",
    "lastChange": "2026-10-15T10:47:53+02:00",
-   "checked": "2026-12-04T14:59:15+01:00",
+   "checked": "2026-12-05T00:33:44+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6965,7 +6940,7 @@
    "status": "nichts Passendes",
    "hash": "650c8ad0b14dbd03f9363f4f271573b9827de25c22e5b72c05a1a56d0faaa22d",
    "lastChange": "2026-10-15T10:47:56+02:00",
-   "checked": "2026-12-04T14:59:17+01:00",
+   "checked": "2026-12-05T00:33:46+01:00",
    "lines": {
     "6a2ec5383646": "alt",
     "a0332a7ec0a1": "alt",
@@ -7045,7 +7020,7 @@
    "status": "nichts Passendes",
    "hash": "8819d1242d8cdc0a01191c330cb39c63cf4db0afdab13ab63612d20b148b1648",
    "lastChange": "2026-11-02T02:48:51+01:00",
-   "checked": "2026-12-04T14:59:19+01:00",
+   "checked": "2026-12-05T00:33:50+01:00",
    "lines": {
     "1acf48a87205": "alt",
     "1600a8177ef1": "alt",
@@ -7059,7 +7034,7 @@
    "status": "nichts Passendes",
    "hash": "ea451416b2ab0deef1763b264955e921498c243c7f77a1dcd64bc3c9034603a8",
    "lastChange": "2026-10-15T10:48:00+02:00",
-   "checked": "2026-12-04T14:59:21+01:00",
+   "checked": "2026-12-05T00:33:52+01:00",
    "lines": {
     "f61fbad4ef6a": "alt",
     "b3ab77e826ed": "alt"
@@ -7072,7 +7047,7 @@
    "status": "nichts Passendes",
    "hash": "616c7a1b211f3c02955355605e07f8062274f9550693f7f9b54585fba757d846",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:23+01:00",
+   "checked": "2026-12-05T00:33:54+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7082,7 +7057,7 @@
    "status": "keine freien Wohnungen",
    "hash": "1a627bc201303e92d32666c5a65be58de747f781992de75d54ce140b40d59513",
    "lastChange": "2026-11-09T14:58:08+01:00",
-   "checked": "2026-12-04T14:59:24+01:00",
+   "checked": "2026-12-05T00:33:56+01:00",
    "lines": {
     "b597149beca1": "alt",
     "9566eb65fe4a": "alt",
@@ -7100,7 +7075,7 @@
    "status": "keine freien Wohnungen",
    "hash": "4129d43107a2e7ec97e76973a5700f587dadecfaa8a1a2986bebe2ef8971f703",
    "lastChange": "2026-11-18T18:37:08+01:00",
-   "checked": "2026-12-04T14:59:29+01:00",
+   "checked": "2026-12-05T00:34:00+01:00",
    "lines": {
     "4bad2be37bea": "alt",
     "968564fa9867": "alt",
@@ -7115,7 +7090,7 @@
    "status": "nichts Passendes",
    "hash": "533651c688ba75d03084623b36e1d15ab8e6488e21a6e3b49fa6394f55b2f639",
    "lastChange": "2026-12-04T14:59:33+01:00",
-   "checked": "2026-12-04T14:59:31+01:00",
+   "checked": "2026-12-05T00:34:02+01:00",
    "lines": {
     "3dad2b21bd98": "alt",
     "7eb7919b1db2": "2026-12-04T14:59:33+01:00",
@@ -7236,7 +7211,7 @@
    "status": "nichts Passendes",
    "hash": "497988e7da5c39b2fef435646a0edd0d4ff0a52a2243247cb921e4ec26415c24",
    "lastChange": "2026-10-15T10:48:14+02:00",
-   "checked": "2026-12-04T14:59:34+01:00",
+   "checked": "2026-12-05T00:34:05+01:00",
    "lines": {
     "9bb5a7b44c1c": "alt",
     "5186e153105e": "alt",
@@ -7250,7 +7225,7 @@
    "status": "nichts Passendes",
    "hash": "3a2ecd9342a29af46f517c1b1ddf8a03eb04773ea5234a07406c260da403284c",
    "lastChange": "2026-11-11T10:41:32+01:00",
-   "checked": "2026-12-04T14:59:35+01:00",
+   "checked": "2026-12-05T00:34:07+01:00",
    "lines": {
     "da26953333b9": "alt",
     "877ef68f6f59": "2026-11-11T10:41:32+01:00"
@@ -7263,7 +7238,7 @@
    "status": "keine freien Wohnungen",
    "hash": "d7270cfa3b028a43e41210af650b8d89059d1ac7c93b4ace487fa0d9588432d8",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:40+01:00",
+   "checked": "2026-12-05T00:34:15+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7273,7 +7248,7 @@
    "status": "keine freien Wohnungen",
    "hash": "1e25b7f55279ae64c8717bbc4c738f315be982539175393dc56db2a6143ffa29",
    "lastChange": "2026-12-02T23:08:08+01:00",
-   "checked": "2026-12-04T14:59:42+01:00",
+   "checked": "2026-12-05T00:34:17+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7283,7 +7258,7 @@
    "status": "nichts Passendes",
    "hash": "3c28fc261e4c71b4d1c3fb6659147d6a058a6fa74232d70265cd79ee33130c80",
    "lastChange": "2026-11-10T18:31:50+01:00",
-   "checked": "2026-12-04T14:59:44+01:00",
+   "checked": "2026-12-05T00:34:19+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7293,7 +7268,7 @@
    "status": "nichts Passendes",
    "hash": "77bed935f9349901963ee4df16014c7a6741308995e09e0eda4fd801b88145f0",
    "lastChange": "2026-10-29T18:32:52+01:00",
-   "checked": "2026-12-04T14:59:46+01:00",
+   "checked": "2026-12-05T00:34:21+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7303,7 +7278,7 @@
    "status": "nichts Passendes",
    "hash": "399d90dff8a8da4e40848957a50d6eed54150633f037c48888fd94d497becfb2",
    "lastChange": "2026-10-15T10:49:49+02:00",
-   "checked": "2026-12-04T14:59:48+01:00",
+   "checked": "2026-12-05T00:34:24+01:00",
    "lines": {
     "7c72d5ab7657": "alt",
     "f8b6e31c6803": "alt",
@@ -7322,7 +7297,7 @@
    "status": "nichts Passendes",
    "hash": "a9be77443b99728cecf5205a704e59e8710d68044f01727f30f07e191a864cf2",
    "lastChange": "2026-11-09T22:35:57+01:00",
-   "checked": "2026-12-04T14:59:51+01:00",
+   "checked": "2026-12-05T00:34:27+01:00",
    "lines": {
     "a8613b8ae1bf": "alt",
     "101bed6556f4": "alt"
@@ -7335,7 +7310,7 @@
    "status": "nichts Passendes",
    "hash": "522fc368e0bc6d70483168bbb31019652b4ec6b79d3d01ac075f0f7c4a1df6c1",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:53+01:00",
+   "checked": "2026-12-05T00:34:29+01:00",
    "lines": {
     "ddc5cae5fc95": "alt"
    },
@@ -7347,7 +7322,7 @@
    "status": "keine freien Wohnungen",
    "hash": "bd0ce26fd5f247b9593571c1174b016a71addaa1a3c0fb334be05710b476698c",
    "lastChange": null,
-   "checked": "2026-12-04T14:59:56+01:00",
+   "checked": "2026-12-05T00:34:32+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7357,7 +7332,7 @@
    "status": "keine freien Wohnungen",
    "hash": "f0790317fa36a8733783af4451330826964ffdcfaab693af1da0ca9284ee5636",
    "lastChange": "2026-11-04T14:53:57+01:00",
-   "checked": "2026-12-04T14:59:58+01:00",
+   "checked": "2026-12-05T00:34:34+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7367,7 +7342,7 @@
    "status": "nichts Passendes",
    "hash": "e12e7fffafac1400feed5e1cae604c7b1ee2459a8d609cff3c631d49bafc6353",
    "lastChange": "2026-10-15T10:50:01+02:00",
-   "checked": "2026-12-04T15:00:00+01:00",
+   "checked": "2026-12-05T00:34:37+01:00",
    "lines": {
     "c3f4552160b0": "alt",
     "1bd1dace7fc3": "alt",
@@ -7389,7 +7364,7 @@
    "status": "nichts Passendes",
    "hash": "0c4bd8920c18776d373221b2a71dbb2ed8d7c89936f5d9975f1efbdd7cde2ca1",
    "lastChange": "2026-10-15T10:50:04+02:00",
-   "checked": "2026-12-04T15:00:03+01:00",
+   "checked": "2026-12-05T00:34:40+01:00",
    "lines": {
     "01592d51db5a": "alt",
     "7428478ce45a": "alt",
@@ -7416,7 +7391,7 @@
    "status": "Fehler",
    "hash": null,
    "lastChange": "2026-10-15T10:50:06+02:00",
-   "checked": "2026-12-04T15:00:06+01:00",
+   "checked": "2026-12-05T00:34:42+01:00",
    "error": "HTTPError"
   },
   "https://www.zumkorn.ch/freie-objekte": {
@@ -7425,7 +7400,7 @@
    "status": "nichts Passendes",
    "hash": "a6a5db6ddbc66a09b1c58c14948a7aa90ecc0acb7f1567be9fda45cf7923d9de",
    "lastChange": null,
-   "checked": "2026-12-04T15:00:10+01:00",
+   "checked": "2026-12-05T00:34:46+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7435,7 +7410,7 @@
    "status": "keine freien Wohnungen",
    "hash": "e95fa418b8581261cd07e7a97dc9ab45826de3c125d392386bb2dbf45ec1810f",
    "lastChange": "2026-10-21T11:20:06+02:00",
-   "checked": "2026-12-04T15:00:12+01:00",
+   "checked": "2026-12-05T00:34:49+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7445,7 +7420,7 @@
    "status": "nichts Passendes",
    "hash": "c5307ff426a77eea6915e4b44868df30acd293dd1a5f08a5a6268dd69844b3a9",
    "lastChange": null,
-   "checked": "2026-12-04T15:00:14+01:00",
+   "checked": "2026-12-05T00:34:52+01:00",
    "lines": {
     "3d463ac1e131": "alt",
     "c1b3757e0177": "alt",
@@ -7471,7 +7446,7 @@
    "status": "nichts Passendes",
    "hash": "e1da0ba3eb5cffc34ff64300ed4ba70389919cd9c8b95ed7482042a883221e61",
    "lastChange": null,
-   "checked": "2026-12-04T15:00:17+01:00",
+   "checked": "2026-12-05T00:34:55+01:00",
    "lines": {
     "90a59aeb15ce": "alt",
     "d25353ea7b20": "alt",
@@ -7504,15 +7479,18 @@
    "name": "Wogeno",
    "url": "https://www.wogeno-zuerich.ch/genossenschaft/freie-wohnungen-und-objekte/",
    "status": "nichts Passendes",
-   "hash": "b921c10a6d49b8b7fa24b6c5605064cc8ab63fe57e37d53958bf1428feb1b3f2",
-   "lastChange": "2026-11-27T10:09:09+01:00",
-   "checked": "2026-12-04T15:00:19+01:00",
+   "hash": "5bf4a21b83f756691b3c8cd78cf34aaee4dc86e031864caab1c35ed3415c07e9",
+   "lastChange": "2026-12-05T00:34:58+01:00",
+   "checked": "2026-12-05T00:34:57+01:00",
    "lines": {
     "cb79bc95fac5": "alt",
     "44d9e374b9e7": "alt",
     "c537e1531557": "alt",
     "47757b116237": "alt",
     "99eeb6968860": "alt",
+    "d5dac098e696": "2026-12-05T00:34:58+01:00",
+    "2d8536a7a7ea": "2026-12-05T00:34:58+01:00",
+    "2c3a2a658642": "2026-12-05T00:34:58+01:00",
     "a13dec4c70f3": "2026-11-11T14:58:58+01:00",
     "7879476652b1": "2026-11-11T14:58:58+01:00",
     "62c5a3cb7584": "2026-11-11T14:58:58+01:00",
@@ -7531,7 +7509,7 @@
    "status": "keine freien Wohnungen",
    "hash": "36de5049a75b8fd1ee565ef591d76b12f2afd0da73495d207103779130e4f58c",
    "lastChange": "2026-10-15T10:50:21+02:00",
-   "checked": "2026-12-04T15:00:21+01:00",
+   "checked": "2026-12-05T00:34:59+01:00",
    "lines": {
     "5dca340a4214": "alt",
     "1191ea9aee22": "alt",
@@ -7555,7 +7533,7 @@
    "status": "nichts Passendes",
    "hash": "2d898a4b0714ab131a0aec0125da82dd5464ea968ade6be2b73561fdc4170cef",
    "lastChange": "2026-11-02T02:49:55+01:00",
-   "checked": "2026-12-04T15:00:22+01:00",
+   "checked": "2026-12-05T00:35:01+01:00",
    "lines": {
     "aca8205858e4": "alt"
    },
@@ -7567,7 +7545,7 @@
    "status": "nichts Passendes",
    "hash": "6854aec56012720162a158e337e0dc6ca498ff85d507da44754af5ad57d5274f",
    "lastChange": "2026-10-15T10:50:24+02:00",
-   "checked": "2026-12-04T15:00:24+01:00",
+   "checked": "2026-12-05T00:35:02+01:00",
    "lines": {
     "dd8c58fea0d9": "alt",
     "49ecb93dcbcf": "alt",
@@ -7584,7 +7562,7 @@
    "status": "nichts Passendes",
    "hash": "862585e0381d7421aaa8d8a11d520d971848ba4923f7602a6547ec329715ec13",
    "lastChange": "2026-12-04T15:00:27+01:00",
-   "checked": "2026-12-04T15:00:26+01:00",
+   "checked": "2026-12-05T00:35:04+01:00",
    "lines": {
     "2852dee541ae": "alt",
     "3cf2e7b1319b": "alt",
@@ -7607,7 +7585,7 @@
    "status": "nichts Passendes",
    "hash": "b8ae7380191da259b79d8fd6e419ce3b39d10afd95545d835f8a5a3bd688e941",
    "lastChange": "2026-12-02T23:08:57+01:00",
-   "checked": "2026-12-04T15:00:28+01:00",
+   "checked": "2026-12-05T00:35:07+01:00",
    "lines": {
     "41c327f44ffe": "alt",
     "f75bdbe98717": "alt",
@@ -7628,7 +7606,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8b2b008c674ed5c2037239a8375c85cbf05c7e5a62d0073673ae9ad32d73b394",
    "lastChange": "2026-10-21T23:22:57+02:00",
-   "checked": "2026-12-04T15:00:31+01:00",
+   "checked": "2026-12-05T00:35:10+01:00",
    "lines": {
     "265602fc7143": "alt"
    },
@@ -7640,7 +7618,7 @@
    "status": "nichts Passendes",
    "hash": "51967b15d869a193284a88c61e00623883eb2e4735e62e5af0f4282ef5d5f2ce",
    "lastChange": "2026-10-20T11:18:40+02:00",
-   "checked": "2026-12-04T15:00:33+01:00",
+   "checked": "2026-12-05T00:35:12+01:00",
    "lines": {
     "57ed92b8fc1c": "alt",
     "932e786d38e4": "alt",
@@ -7654,7 +7632,7 @@
    "status": "nichts Passendes",
    "hash": "0656a3139baed03a66fad8d4b05842968edb2658b9a5d2295b53b13508d26852",
    "lastChange": null,
-   "checked": "2026-12-04T15:00:38+01:00",
+   "checked": "2026-12-05T00:35:16+01:00",
    "lines": {
     "339bc6b28664": "alt",
     "c18655e1116f": "alt",
@@ -7670,7 +7648,7 @@
    "status": "nichts Passendes",
    "hash": "892ba5c5e2afd1538370bf547b6e2ec440e009cedd0c9c55f6c44959eb6fafde",
    "lastChange": "2026-11-04T14:54:44+01:00",
-   "checked": "2026-12-04T15:00:40+01:00",
+   "checked": "2026-12-05T00:35:18+01:00",
    "lines": {
     "36ba843664fd": "2026-10-28T10:34:27+01:00",
     "595acbadedf3": "2026-10-28T10:34:27+01:00",
@@ -7702,7 +7680,7 @@
    "status": "nichts Passendes",
    "hash": "c78019746416daa9a742f7ca8714c1a4fd85d3ad3ee4f8918ff4a6f7e8672bdf",
    "lastChange": "2026-11-02T18:40:15+01:00",
-   "checked": "2026-12-04T15:00:43+01:00",
+   "checked": "2026-12-05T00:35:21+01:00",
    "lines": {
     "b795be18a3eb": "2026-11-02T18:40:15+01:00",
     "6560e063fbd0": "alt"
@@ -7715,7 +7693,7 @@
    "status": "nichts Passendes",
    "hash": "2edd471709e7af2b27766e2c56df911e689136f2889291bed9a9318d81230e49",
    "lastChange": "2026-12-04T02:33:00+01:00",
-   "checked": "2026-12-04T15:00:46+01:00",
+   "checked": "2026-12-05T00:35:24+01:00",
    "lines": {
     "ccc88982ae65": "2026-11-12T23:31:00+01:00",
     "fad0e19fbf30": "alt",
@@ -7746,7 +7724,7 @@
    "status": "nichts Passendes",
    "hash": "e10c0877baae1a01b960579442832c027a11f875d660b24ea20092d7181dface",
    "lastChange": "2026-10-15T10:50:53+02:00",
-   "checked": "2026-12-04T15:00:48+01:00",
+   "checked": "2026-12-05T00:35:28+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7756,7 +7734,7 @@
    "status": "gesperrt",
    "hash": null,
    "lastChange": null,
-   "checked": "2026-12-04T15:00:51+01:00",
+   "checked": "2026-12-05T00:35:31+01:00",
    "error": "robots.txt erlaubt keinen automatischen Abruf"
   },
   "https://wsgz.ch/de/": {
@@ -7765,7 +7743,7 @@
    "status": "nichts Passendes",
    "hash": "b223145f6be194f4faf994320e4ea468990ebb23a3f20b183da9d9d1050a0690",
    "lastChange": "2026-10-15T10:50:55+02:00",
-   "checked": "2026-12-04T15:00:52+01:00",
+   "checked": "2026-12-05T00:35:31+01:00",
    "lines": {
     "51b83111b4af": "alt",
     "7de87a3723c9": "alt",
@@ -7781,12 +7759,11 @@
    "name": "Zurlinden",
    "url": "https://www.bgzurlinden.ch/freie-mietobjekte",
    "status": "nichts Passendes",
-   "hash": "5570195e1d485e6b08b6c399e70ae396b0ccba2863a93815c5a4e47cff820d31",
-   "lastChange": "2026-12-04T02:33:06+01:00",
-   "checked": "2026-12-04T15:00:53+01:00",
+   "hash": "3d10822fe24519552f839a79a3a86dab78f52eb53486edff55c3b527cf2bf1ba",
+   "lastChange": "2026-12-05T00:35:34+01:00",
+   "checked": "2026-12-05T00:35:33+01:00",
    "lines": {
-    "1164944f7db8": "2026-12-04T02:33:06+01:00",
-    "a9a62c879863": "alt"
+    "1164944f7db8": "2026-12-04T02:33:06+01:00"
    },
    "sizes": []
   },
@@ -7796,7 +7773,7 @@
    "status": "nichts Passendes",
    "hash": "7601ea6886a7e95fdf229290a8174f59ad20268f1d445a32c6f195375b556aea",
    "lastChange": null,
-   "checked": "2026-12-04T15:00:55+01:00",
+   "checked": "2026-12-05T00:35:35+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7804,13 +7781,12 @@
    "name": "Hofgarten (geho)",
    "url": "https://www.geho.ch/vermietung/",
    "status": "nichts Passendes",
-   "hash": "1a2e6b1601c7def0c7e67e6d8db084431b0fd4e58393229e83d661acdc791d13",
-   "lastChange": "2026-11-29T23:57:38+01:00",
-   "checked": "2026-12-04T15:00:57+01:00",
+   "hash": "ebae2da73b2d4d184fbc4cac5ac21ecb291ca0a5a235cdf9d7f025decf739759",
+   "lastChange": "2026-12-05T00:35:38+01:00",
+   "checked": "2026-12-05T00:35:37+01:00",
    "lines": {
     "1378866bb13f": "alt",
     "c11df6257386": "2026-11-26T23:00:13+01:00",
-    "b5c47f3b4962": "2026-11-06T18:35:40+01:00",
     "0db3d993ee49": "2026-11-02T14:55:38+01:00",
     "cb292753070f": "2026-11-27T10:09:47+01:00"
    },
@@ -7818,22 +7794,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-20T08:50:29+01:00",
-   "ok": [
-    "Flatfox",
-    "ImmoStreet",
-    "alle-immobilien",
-    "RealAdvisor",
-    "immobilier.ch",
-    "Ron Orp",
-    "Genossenschaften"
-   ],
-   "failed": [
-    "Genossenschaften nicht lesbar: Zentralstrasse, Zürich 2 (BGZ2)"
-   ],
-   "new": 1
-  },
   {
    "at": "2026-11-20T18:22:14+01:00",
    "ok": [
@@ -8297,6 +8257,22 @@
     "Genossenschaften nicht lesbar: BEP, Zentralstrasse, Zürich 2 (BGZ2)"
    ],
    "new": 2
+  },
+  {
+   "at": "2026-12-05T00:35:39+01:00",
+   "ok": [
+    "Flatfox",
+    "RealAdvisor",
+    "immobilier.ch",
+    "Ron Orp",
+    "Genossenschaften"
+   ],
+   "failed": [
+    "ImmoStreet: Website blockiert (HTTP 403)",
+    "alle-immobilien: Website blockiert (HTTP 403)",
+    "Genossenschaften nicht lesbar: BEP, Zentralstrasse, Zürich 2 (BGZ2)"
+   ],
+   "new": 0
   }
  ],
  "flatfoxSkip": [
@@ -8455,9 +8431,13 @@
   86595927,
   86601400,
   86601660,
+  86604595,
   86606600,
   86607828,
-  86608660
+  86608660,
+  86609979,
+  86610027,
+  86610037
  ],
  "geocache": {
   "address:Georg-Kempf-Strasse 20 8046 Zürich": [

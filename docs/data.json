@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:12:01+01:00",
+ "updated": "2026-12-09T19:33:46+01:00",
  "filter": {
   "min_rooms": 4.5,
   "max_rent": 4000,
@@ -9,6 +9,81 @@
   "include_temporary": true
  },
  "listings": [
+  {
+   "id": "hagenholzstr-102-8050-4-5",
+   "kind": "markt",
+   "coop": "CSL Immobilien AG",
+   "source": "Flatfox",
+   "address": "Hagenholzstr. 102",
+   "zip": 8050,
+   "quartier": "Zürich",
+   "rooms": 4.5,
+   "rent": 3618.0,
+   "rentType": "brutto",
+   "area": 157.0,
+   "moveIn": "sofort",
+   "temporary": false,
+   "tempHint": "",
+   "tempV": 3,
+   "url": "https://flatfox.ch/de/wohnung/hagenholzstr-102-8050-zurich/86621710/",
+   "note": "",
+   "lat": 47.4143916,
+   "lng": 8.558151400000002,
+   "extKey": "flatfox:86621710",
+   "firstSeen": "2026-12-09T19:33:46+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
+   "status": "aktiv"
+  },
+  {
+   "id": "hagenholzstr-94-8050-5-5",
+   "kind": "markt",
+   "coop": "CSL Immobilien AG",
+   "source": "Flatfox",
+   "address": "Hagenholzstr. 94",
+   "zip": 8050,
+   "quartier": "Zürich",
+   "rooms": 5.5,
+   "rent": 3700.0,
+   "rentType": "brutto",
+   "area": 148.0,
+   "moveIn": "sofort",
+   "temporary": false,
+   "tempHint": "",
+   "tempV": 3,
+   "url": "https://flatfox.ch/de/wohnung/hagenholzstr-94-8050-zurich/86621709/",
+   "note": "",
+   "lat": 47.4135067,
+   "lng": 8.5582952,
+   "extKey": "flatfox:86621709",
+   "firstSeen": "2026-12-09T19:33:46+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
+   "status": "aktiv"
+  },
+  {
+   "id": "realadvisor-de-mieten-wohnung-8055-zurich-vbg4-e79r",
+   "kind": "markt",
+   "coop": "Tauschwohnung.ch",
+   "source": "RealAdvisor",
+   "address": "",
+   "zip": 8055,
+   "quartier": "Zürich",
+   "rooms": 4.5,
+   "rent": 2160.0,
+   "rentType": "brutto",
+   "area": 80.0,
+   "moveIn": "",
+   "temporary": true,
+   "tempHint": "…CHF gegen bis zu 1200 CHF Leider ist die Wohnung befristet, aber frühestens 2030 (es könnte länger sein)&quo…",
+   "tempV": 3,
+   "url": "https://realadvisor.ch/de/mieten/wohnung/8055-zurich-VBG4-E79R",
+   "note": "",
+   "lat": 47.364178,
+   "lng": 8.490266,
+   "approx": true,
+   "firstSeen": "2026-12-09T19:33:46+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
+   "status": "aktiv"
+  },
   {
    "id": "fluelastrasse-25-8047-4-5",
    "kind": "markt",
@@ -31,7 +106,8 @@
    "lng": 8.4957235,
    "firstSeen": "2026-12-09T03:12:01+01:00",
    "lastSeen": "2026-12-09T03:12:01+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "8047-zuirch-8047-6",
@@ -81,7 +157,7 @@
    "lng": 8.551471745651,
    "extKey": "flatfox:86584864",
    "firstSeen": "2026-12-08T17:01:42+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -106,7 +182,7 @@
    "lng": 8.588651745651,
    "extKey": "flatfox:86617910",
    "firstSeen": "2026-12-08T17:01:42+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -131,7 +207,7 @@
    "lng": 8.543941401064,
    "extKey": "flatfox:86615021",
    "firstSeen": "2026-12-08T03:39:48+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -180,7 +256,8 @@
    "isHint": true,
    "firstSeen": "2026-12-08T03:39:48+01:00",
    "lastSeen": "2026-12-09T03:12:01+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "coop-pwg-11f718ad83f4",
@@ -202,7 +279,8 @@
    "isHint": true,
    "firstSeen": "2026-12-08T03:39:48+01:00",
    "lastSeen": "2026-12-09T03:12:01+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "hohlstrasse-221-8004-4-5",
@@ -277,7 +355,7 @@
    "lng": 8.567933861161,
    "extKey": "flatfox:86590872",
    "firstSeen": "2026-12-05T18:33:35+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -302,7 +380,7 @@
    "lng": 8.519428204499,
    "extKey": "flatfox:85821592",
    "firstSeen": "2026-12-05T09:32:00+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -327,7 +405,7 @@
    "lng": 8.480142474727,
    "extKey": "flatfox:86608522",
    "firstSeen": "2026-12-04T15:00:59+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -378,7 +456,7 @@
    "lng": 8.551394782388,
    "extKey": "flatfox:86606830",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -403,7 +481,7 @@
    "lng": 8.557975782384,
    "extKey": "flatfox:86605096",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -428,7 +506,7 @@
    "lng": 8.497517782389,
    "extKey": "flatfox:86603979",
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -453,7 +531,7 @@
    "lng": 8.597397,
    "approx": true,
    "firstSeen": "2026-12-04T02:33:11+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -478,7 +556,7 @@
    "lng": 8.497321101154,
    "extKey": "flatfox:86488547",
    "firstSeen": "2026-12-02T23:09:24+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -503,7 +581,7 @@
    "lng": 8.597397,
    "approx": true,
    "firstSeen": "2026-12-02T23:09:24+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -528,7 +606,7 @@
    "lng": 8.541404604889,
    "extKey": "flatfox:86598450",
    "firstSeen": "2026-12-02T00:16:24+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -579,7 +657,7 @@
    "lng": 8.523748604886,
    "extKey": "flatfox:86596434",
    "firstSeen": "2026-12-02T00:16:24+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -656,7 +734,7 @@
    "lng": 8.513162104728,
    "extKey": "flatfox:86593994",
    "firstSeen": "2026-12-01T04:16:09+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -707,7 +785,7 @@
    "lng": 8.5205,
    "approx": true,
    "firstSeen": "2026-11-29T23:57:39+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -732,7 +810,7 @@
    "lng": 8.522052223995,
    "extKey": "flatfox:86587738",
    "firstSeen": "2026-11-27T22:42:35+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -757,7 +835,7 @@
    "lng": 8.528621592012,
    "extKey": "flatfox:86586698",
    "firstSeen": "2026-11-27T10:09:48+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -934,7 +1012,8 @@
    "extKey": "flatfox:86577979",
    "firstSeen": "2026-11-25T04:49:24+01:00",
    "lastSeen": "2026-12-09T03:12:01+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "hohlstrasse-30-8004-4-5",
@@ -958,7 +1037,7 @@
    "lng": 8.527155212203,
    "extKey": "flatfox:86576721",
    "firstSeen": "2026-11-24T20:47:12+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -983,7 +1062,7 @@
    "lng": 8.529430212206,
    "extKey": "flatfox:86576651",
    "firstSeen": "2026-11-24T20:47:12+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1111,7 +1190,7 @@
    "lng": 8.530201262271,
    "extKey": "flatfox:86565548",
    "firstSeen": "2026-11-22T23:10:07+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1136,7 +1215,8 @@
    "lng": 8.556884,
    "firstSeen": "2026-11-22T08:32:34+01:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "schwandenholzstrasse-206-8046-4-5",
@@ -1159,7 +1239,7 @@
    "lat": 47.424104742425,
    "lng": 8.522524609882,
    "firstSeen": "2026-11-21T14:06:03+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "extKey": "flatfox:86599379"
   },
@@ -1211,7 +1291,7 @@
    "lng": 8.541352474721,
    "extKey": "flatfox:86608776",
    "firstSeen": "2026-11-20T08:50:29+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1286,7 +1366,7 @@
    "lng": 8.531935124673,
    "extKey": "flatfox:86553814",
    "firstSeen": "2026-11-18T18:38:48+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1311,7 +1391,7 @@
    "lng": 8.557242324821,
    "extKey": "flatfox:86552527",
    "firstSeen": "2026-11-18T00:43:22+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1336,7 +1416,7 @@
    "lng": 8.502162323825,
    "extKey": "flatfox:86548911",
    "firstSeen": "2026-11-18T00:43:22+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1385,7 +1465,7 @@
    "lng": 8.510864769589,
    "extKey": "flatfox:86530289",
    "firstSeen": "2026-11-17T14:56:13+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1609,7 +1689,7 @@
    "lng": 8.514702101181,
    "extKey": "flatfox:86484709",
    "firstSeen": "2026-11-16T08:22:43+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1685,7 +1765,7 @@
    "lng": 8.480952101395,
    "extKey": "flatfox:86444824",
    "firstSeen": "2026-11-14T02:07:28+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -1787,8 +1867,8 @@
    "lng": 8.599022511508,
    "extKey": "flatfox:86538992",
    "firstSeen": "2026-11-12T23:31:10+01:00",
-   "lastSeen": "2026-12-02T00:16:24+01:00",
-   "status": "weg",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
+   "status": "aktiv",
    "goneSince": "2026-12-02T23:09:24+01:00"
   },
   {
@@ -2124,7 +2204,8 @@
    "approx": true,
    "firstSeen": "2026-11-11T14:59:39+01:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "pflanzschulstrasse-47-8004-4-5",
@@ -2173,7 +2254,7 @@
    "lng": 8.493931034517,
    "extKey": "flatfox:86445646",
    "firstSeen": "2026-11-10T14:55:43+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-12-02T00:16:24+01:00"
   },
@@ -2457,7 +2538,7 @@
    "lng": 8.487007,
    "approx": true,
    "firstSeen": "2026-11-09T14:59:44+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -2509,7 +2590,7 @@
    "lng": 8.479301996918,
    "extKey": "flatfox:86524767",
    "firstSeen": "2026-11-08T22:21:42+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -2586,7 +2667,7 @@
    "lng": 8.590653212209,
    "extKey": "flatfox:86576008",
    "firstSeen": "2026-11-07T22:20:56+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -2637,7 +2718,7 @@
    "lng": 8.559831021549,
    "extKey": "flatfox:86519570",
    "firstSeen": "2026-11-07T22:20:56+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -2788,7 +2869,7 @@
    "lat": 47.406158,
    "lng": 8.485854,
    "firstSeen": "2026-11-06T10:44:26+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -2914,7 +2995,7 @@
    "lng": 8.520491611833,
    "extKey": "flatfox:86518928",
    "firstSeen": "2026-11-05T18:42:51+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3042,7 +3123,7 @@
    "lng": 8.543517454862,
    "extKey": "flatfox:86507239",
    "firstSeen": "2026-11-05T15:00:46+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3149,31 +3230,6 @@
    "goneSince": "2026-11-10T10:39:19+01:00"
   },
   {
-   "id": "naglerwiesenstrasse-78-8049-4-5",
-   "kind": "markt",
-   "coop": "",
-   "source": "ImmoStreet",
-   "address": "Naglerwiesenstrasse 78",
-   "zip": 8049,
-   "quartier": "Zürich",
-   "rooms": 4.5,
-   "rent": 3400.0,
-   "rentType": "brutto",
-   "area": 104.0,
-   "moveIn": "",
-   "temporary": false,
-   "tempHint": "",
-   "tempV": 3,
-   "url": "https://www.homegate.ch/mieten/4003598746",
-   "note": "",
-   "lat": 47.4130849,
-   "lng": 8.4799069,
-   "firstSeen": "2026-11-03T02:49:13+01:00",
-   "lastSeen": "2026-11-09T02:56:34+01:00",
-   "status": "weg",
-   "goneSince": "2026-11-09T06:45:14+01:00"
-  },
-  {
    "id": "bienenstrasse-5-8004-4-5",
    "kind": "markt",
    "coop": "",
@@ -3195,7 +3251,7 @@
    "lng": 8.507311101158,
    "extKey": "flatfox:86603317",
    "firstSeen": "2026-11-02T18:40:30+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-14T02:07:28+01:00"
   },
@@ -3250,32 +3306,6 @@
    "status": "aktiv"
   },
   {
-   "id": "kyburgstrasse-26-8037-4-5",
-   "kind": "markt",
-   "coop": "",
-   "source": "Flatfox",
-   "address": "Kyburgstrasse 26",
-   "zip": 8037,
-   "quartier": "Wipkingen",
-   "rooms": 4.5,
-   "rent": 1550.0,
-   "rentType": "brutto",
-   "area": 85.0,
-   "moveIn": "sofort",
-   "temporary": false,
-   "tempHint": "",
-   "tempV": 3,
-   "url": "https://flatfox.ch/de/wohnung/kyburgstrasse-26-8037-wipkingen/86419338/",
-   "note": "",
-   "lat": 47.393254522423,
-   "lng": 8.526592179865,
-   "extKey": "flatfox:86419338",
-   "firstSeen": "2026-11-02T02:50:34+01:00",
-   "lastSeen": "2026-11-09T14:59:44+01:00",
-   "status": "weg",
-   "goneSince": "2026-11-09T18:42:24+01:00"
-  },
-  {
    "id": "realadvisor-de-mieten-wohnung-8049-zurich-6zmd-qxlg",
    "kind": "markt",
    "coop": "Tauschwohnung.ch",
@@ -3297,7 +3327,7 @@
    "lng": 8.50045,
    "approx": true,
    "firstSeen": "2026-11-01T14:34:18+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3349,7 +3379,8 @@
    "approx": true,
    "firstSeen": "2026-10-31T22:19:12+01:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8052-zurich-pmg2-9w25",
@@ -3379,26 +3410,26 @@
   {
    "id": "8057-zurich-8057-4-5",
    "kind": "markt",
-   "coop": "",
+   "coop": "UMS AG - Untermietservice - Temporary Housing",
    "source": "Flatfox",
-   "address": "8057 Zürich",
+   "address": "8057 Zurich",
    "zip": 8057,
-   "quartier": "Zürich",
+   "quartier": "Zurich",
    "rooms": 4.5,
-   "rent": 3100.0,
+   "rent": 4000.0,
    "rentType": "brutto",
-   "area": 100.0,
-   "moveIn": "2027-02-15",
+   "area": 115.0,
+   "moveIn": "2026-12-15",
    "temporary": true,
-   "tempHint": "…4.5-Zi. Wohnung für einen Monat zur Untermiete Im Zeitraum vom 15. Februar bis 15. März bieten w…",
+   "tempHint": "…WOHNUNG IN ZÜRICH - KREIS 10 WIPKINGEN, MÖBLIERT, TEMPORÄR MIETDAUER ab 15. Dezember 2026 bis 15. April 2027…",
    "tempV": 3,
-   "url": "https://flatfox.ch/de/wohnung/8057-zurich/86504134/",
+   "url": "https://flatfox.ch/de/wohnung/8057-zurich/86612312/",
    "note": "",
-   "lat": 47.398251721711,
-   "lng": 8.546857121956,
-   "extKey": "flatfox:86504134",
+   "lat": 47.398216651413364,
+   "lng": 8.546926454502701,
+   "extKey": "flatfox:86612312",
    "firstSeen": "2026-10-31T14:32:59+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3653,7 +3684,7 @@
    "lng": 8.532646,
    "approx": true,
    "firstSeen": "2026-10-30T14:46:52+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3678,7 +3709,7 @@
    "lng": 8.543152,
    "approx": true,
    "firstSeen": "2026-10-30T14:46:52+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3881,7 +3912,7 @@
    "lat": 47.3239347,
    "lng": 8.5094767,
    "firstSeen": "2026-10-28T14:43:39+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -3906,7 +3937,7 @@
    "lng": 8.496561744658,
    "extKey": "flatfox:86616090",
    "firstSeen": "2026-10-28T10:36:04+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4006,7 +4037,7 @@
    "lng": 8.560142094578,
    "extKey": "flatfox:86447202",
    "firstSeen": "2026-10-26T18:29:03+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4057,7 +4088,7 @@
    "lng": 8.536712261852,
    "extKey": "flatfox:86484613",
    "firstSeen": "2026-10-26T16:09:53+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4082,7 +4113,7 @@
    "lng": 8.475772261851,
    "extKey": "flatfox:86443155",
    "firstSeen": "2026-10-26T16:09:53+01:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-02T22:28:41+01:00"
   },
@@ -4112,57 +4143,6 @@
    "status": "aktiv"
   },
   {
-   "id": "buchholzstrasse-8053-4-5",
-   "kind": "markt",
-   "coop": "privat",
-   "source": "Ron Orp",
-   "address": "Buchholzstrasse",
-   "zip": 8053,
-   "quartier": "Zürich",
-   "rooms": 4.5,
-   "rent": 3250.0,
-   "rentType": "",
-   "area": 100.0,
-   "moveIn": "",
-   "temporary": false,
-   "tempHint": "",
-   "tempV": 3,
-   "url": "https://ronorp.net/market/posts/45-zimmer-wohnung-in-witikon-mit-blick-ins-grune",
-   "note": "4.5-Zimmer-Wohnung in Witikon mit Blick ins Grüne",
-   "lat": 47.3607489,
-   "lng": 8.5873719,
-   "zipOptional": true,
-   "firstSeen": "2026-10-25T22:09:45+01:00",
-   "lastSeen": "2026-10-26T10:27:44+01:00",
-   "status": "weg",
-   "goneSince": "2026-11-09T10:45:46+01:00"
-  },
-  {
-   "id": "adresse-auf-anfrage-8032-4-5",
-   "kind": "markt",
-   "coop": "",
-   "source": "ImmoStreet",
-   "address": "Adresse auf Anfrage",
-   "zip": 8032,
-   "quartier": "Zürich",
-   "rooms": 4.5,
-   "rent": 3450.0,
-   "rentType": "brutto",
-   "area": 95.0,
-   "moveIn": "",
-   "temporary": false,
-   "tempHint": "",
-   "tempV": 3,
-   "url": "https://www.homegate.ch/mieten/4003578837",
-   "note": "",
-   "lat": 47.36627197301857,
-   "lng": 8.564278937605394,
-   "firstSeen": "2026-10-24T23:09:09+02:00",
-   "lastSeen": "2026-11-09T02:56:34+01:00",
-   "status": "weg",
-   "goneSince": "2026-11-09T06:45:14+01:00"
-  },
-  {
    "id": "studackerstrasse-7-8038-4-5",
    "kind": "markt",
    "coop": "Tauschwohnung.ch",
@@ -4183,7 +4163,7 @@
    "lat": 47.339199,
    "lng": 8.530818,
    "firstSeen": "2026-10-24T07:14:25+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4232,7 +4212,7 @@
    "lng": 8.550671984738,
    "extKey": "flatfox:86472164",
    "firstSeen": "2026-10-21T19:28:47+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4305,7 +4285,7 @@
    "lng": 8.535341401061,
    "extKey": "flatfox:86614014",
    "firstSeen": "2026-10-21T03:23:42+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-11-16T20:01:08+01:00"
   },
@@ -4556,7 +4536,7 @@
    "lng": 8.478903202289,
    "extKey": "flatfox:86462741",
    "firstSeen": "2026-10-18T19:10:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4582,7 +4562,8 @@
    "approx": true,
    "firstSeen": "2026-10-18T19:10:02+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8003-zurich-elxj-nz4p",
@@ -4607,7 +4588,8 @@
    "approx": true,
    "firstSeen": "2026-10-18T19:10:02+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv"
+   "status": "weg",
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "8047-zurich-8047-4-5",
@@ -4631,7 +4613,7 @@
    "lng": 8.490588992302,
    "extKey": "flatfox:86461299",
    "firstSeen": "2026-10-17T15:19:28+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4808,7 +4790,7 @@
    "lng": 8.520051588638,
    "extKey": "flatfox:86358300",
    "firstSeen": "2026-10-15T10:51:05+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4884,7 +4866,7 @@
    "lng": 8.497051602559,
    "extKey": "flatfox:86451008",
    "firstSeen": "2026-10-14T11:18:03+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -4986,7 +4968,7 @@
    "lng": 8.52337,
    "approx": true,
    "firstSeen": "2026-10-13T15:13:19+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv"
   },
   {
@@ -5037,7 +5019,7 @@
    "lng": 8.499256384521,
    "extKey": "flatfox:86358122",
    "firstSeen": "2026-10-13T11:04:19+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-12-04T02:33:11+01:00"
   },
@@ -5063,7 +5045,7 @@
    "lng": 8.493632101331,
    "extKey": "flatfox:86561356",
    "firstSeen": "2026-10-12T23:04:19+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "goneSince": "2026-10-27T22:21:28+01:00"
   },
@@ -5234,7 +5216,7 @@
    "lat": 47.369832,
    "lng": 8.5184801,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5283,7 +5265,7 @@
    "lat": 47.3239196,
    "lng": 8.5098239,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5356,7 +5338,7 @@
    "lat": 47.3402761,
    "lng": 8.5212368,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5406,7 +5388,7 @@
    "lat": 47.373064133719,
    "lng": 8.564772261771,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "…Befristet: Grosszügige 5-Zimmerwohnung an exklusiver Lage i…",
    "tempV": 3,
@@ -5455,7 +5437,7 @@
    "lat": 47.407875201205,
    "lng": 8.552451641023,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3,
@@ -5708,9 +5690,10 @@
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv",
+   "status": "weg",
    "tempHint": "",
-   "tempV": 3
+   "tempV": 3,
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8038-zurich-6zmd-dqa2",
@@ -5732,7 +5715,7 @@
    "lng": 8.53752,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5784,9 +5767,10 @@
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv",
+   "status": "weg",
    "tempHint": "",
-   "tempV": 3
+   "tempV": 3,
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8049-zurich-mxg4-4bra",
@@ -5808,7 +5792,7 @@
    "lng": 8.50045,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5833,7 +5817,7 @@
    "lng": 8.490266,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5885,9 +5869,10 @@
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv",
+   "status": "weg",
    "tempHint": "",
-   "tempV": 3
+   "tempV": 3,
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8050-zurich-zz74-b4lo",
@@ -5910,9 +5895,10 @@
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
    "lastSeen": "2026-11-25T04:49:24+01:00",
-   "status": "aktiv",
+   "status": "weg",
    "tempHint": "",
-   "tempV": 3
+   "tempV": 3,
+   "goneSince": "2026-12-09T19:33:46+01:00"
   },
   {
    "id": "realadvisor-de-mieten-wohnung-8047-zurich-dnxb-mbew",
@@ -5934,7 +5920,7 @@
    "lng": 8.487007,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5959,7 +5945,7 @@
    "lng": 8.508303,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -5984,7 +5970,7 @@
    "lng": 8.541609,
    "approx": true,
    "firstSeen": "2026-10-12T19:25:57+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "tempHint": "",
    "tempV": 3
@@ -6033,7 +6019,7 @@
    "note": "",
    "extKey": "flatfox:86448309",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.385144201718,
    "lng": 8.480958371823,
@@ -6058,7 +6044,7 @@
    "note": "",
    "extKey": "flatfox:86429045",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.371254201182,
    "lng": 8.525932212148,
@@ -6135,7 +6121,7 @@
    "note": "",
    "extKey": "flatfox:86479921",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.380721722065,
    "lng": 8.517321181686,
@@ -6212,7 +6198,7 @@
    "note": "",
    "extKey": "flatfox:86406914",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.383231721833,
    "lng": 8.501051494726,
@@ -6238,7 +6224,7 @@
    "note": "",
    "extKey": "flatfox:86394134",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.356614201182,
    "lng": 8.592272212141,
@@ -6263,7 +6249,7 @@
    "note": "",
    "extKey": "flatfox:86464687",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.334304742365,
    "lng": 8.512520921799,
@@ -6417,7 +6403,7 @@
    "note": "",
    "extKey": "flatfox:86357917",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.403334201182,
    "lng": 8.582932212146,
@@ -6442,7 +6428,7 @@
    "note": "",
    "extKey": "flatfox:86521639",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.386981721699,
    "lng": 8.473912371561,
@@ -6468,7 +6454,7 @@
    "note": "",
    "extKey": "flatfox:86311503",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.426128201186,
    "lng": 8.504762212144,
@@ -6545,7 +6531,7 @@
    "note": "",
    "extKey": "flatfox:86527598",
    "firstSeen": "2026-10-12T17:29:02+02:00",
-   "lastSeen": "2026-12-09T03:12:01+01:00",
+   "lastSeen": "2026-12-09T19:33:46+01:00",
    "status": "aktiv",
    "lat": 47.403331722143,
    "lng": 8.582935445825,
@@ -6560,7 +6546,7 @@
    "status": "nichts Passendes",
    "hash": "67ac8fc57d07bc179d64385becb08e8c6a413c2c9626a53accccdc8383efa4c1",
    "lastChange": "2026-12-04T02:30:34+01:00",
-   "checked": "2026-12-09T03:09:21+01:00",
+   "checked": "2026-12-09T19:29:15+01:00",
    "lines": {
     "0bea49de4995": "alt",
     "4751b82f8669": "alt",
@@ -6591,7 +6577,7 @@
    "status": "keine freien Wohnungen",
    "hash": "a1f86016056058576171a67543f05e31b057e65d9fa5b3b5f448be892ebb7c90",
    "lastChange": "2026-11-02T02:47:57+01:00",
-   "checked": "2026-12-09T03:09:23+01:00",
+   "checked": "2026-12-09T19:29:18+01:00",
    "lines": {
     "9a8b296e1db2": "alt",
     "de9f20f6bebc": "alt",
@@ -6606,7 +6592,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8636e5f9bce3bed67a3c70db2e8fdf6055a4dfa5ee52f40ed16ebdbedc9c6e7c",
    "lastChange": "2026-10-15T10:47:05+02:00",
-   "checked": "2026-12-09T03:09:26+01:00",
+   "checked": "2026-12-09T19:29:20+01:00",
    "lines": {
     "4733bfff5fbd": "alt",
     "70d3c996b21e": "alt"
@@ -6619,7 +6605,7 @@
    "status": "keine freien Wohnungen",
    "hash": "e891c509c27e168d4a0ec260097f35813c7364189253297294f55d4ee78201cf",
    "lastChange": "2026-10-15T10:47:08+02:00",
-   "checked": "2026-12-09T03:09:27+01:00",
+   "checked": "2026-12-09T19:29:22+01:00",
    "lines": {
     "9ab66be9ab20": "alt",
     "0c0322cdc6d3": "alt"
@@ -6632,7 +6618,7 @@
    "status": "Fehler",
    "hash": null,
    "lastChange": "2026-10-26T16:07:12+01:00",
-   "checked": "2026-12-09T03:09:30+01:00",
+   "checked": "2026-12-09T19:29:26+01:00",
    "error": "HTTPError"
   },
   "https://www.bonlieu.ch/der-bonlieuwohnbereich.html": {
@@ -6641,7 +6627,7 @@
    "status": "nichts Passendes",
    "hash": "b7fe5fc58859cf75b351739987864535dab180bcc61f41677aca0b9d05b4375d",
    "lastChange": "2026-10-15T10:47:12+02:00",
-   "checked": "2026-12-09T03:09:36+01:00",
+   "checked": "2026-12-09T19:29:32+01:00",
    "lines": {
     "25225ca7ca5d": "alt",
     "dd2f4c3dfaad": "alt",
@@ -6671,7 +6657,7 @@
    "status": "nichts Passendes",
    "hash": "52be75f12914696bb879a6a5a09797d01290f68a2313cb24e3589985206ae453",
    "lastChange": "2026-11-02T02:48:09+01:00",
-   "checked": "2026-12-09T03:09:38+01:00",
+   "checked": "2026-12-09T19:29:34+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6681,7 +6667,7 @@
    "status": "nichts Passendes",
    "hash": "66ba1de4b8dd126735c31b57cd88f64a0f78378eeb8cfee9aa90f20871f6568e",
    "lastChange": null,
-   "checked": "2026-12-09T03:09:40+01:00",
+   "checked": "2026-12-09T19:29:37+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6691,7 +6677,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8ad6a57e86a7e8517609d5d4a2c6c7721ecfcefc48fc174795b8e3640edb8c62",
    "lastChange": null,
-   "checked": "2026-12-09T03:09:42+01:00",
+   "checked": "2026-12-09T19:29:39+01:00",
    "lines": {
     "eea77c03bd1c": "alt",
     "6960f8197515": "alt"
@@ -6704,7 +6690,7 @@
    "status": "nichts Passendes",
    "hash": "d356459c1989b07b2d64da3b4ae110603977c82bbd1d374f531295a425ca4f23",
    "lastChange": "2026-10-15T10:47:20+02:00",
-   "checked": "2026-12-09T03:09:43+01:00",
+   "checked": "2026-12-09T19:29:45+01:00",
    "lines": {
     "976a36a4a812": "alt",
     "e186f079a2bd": "alt"
@@ -6717,7 +6703,7 @@
    "status": "nichts Passendes",
    "hash": "e8bdd5c81705cf3da61acdc991cc001ea32c5939ffb9dd34ffb2ff272ff430c8",
    "lastChange": "2026-10-15T10:47:21+02:00",
-   "checked": "2026-12-09T03:09:45+01:00",
+   "checked": "2026-12-09T19:29:47+01:00",
    "lines": {
     "df6f32246572": "alt",
     "0a32fdb9052b": "alt"
@@ -6730,7 +6716,7 @@
    "status": "keine freien Wohnungen",
    "hash": "d117bd606e80aa8cccf68bd6609f22579ba59f7cdaffba45bb728a043a3aa1e2",
    "lastChange": "2026-12-08T03:37:27+01:00",
-   "checked": "2026-12-09T03:09:46+01:00",
+   "checked": "2026-12-09T19:29:48+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6740,7 +6726,7 @@
    "status": "nichts Passendes",
    "hash": "655540b1ad63076fd2bb542d1b5e2310c1f13281f06458c3fdccbaa44a960e1b",
    "lastChange": "2026-10-15T10:47:26+02:00",
-   "checked": "2026-12-09T03:09:48+01:00",
+   "checked": "2026-12-09T19:29:50+01:00",
    "lines": {
     "35de5e52d57b": "alt",
     "2adb9e142996": "alt",
@@ -6754,7 +6740,7 @@
    "status": "nichts Passendes",
    "hash": "9f3412fb3bb6ee6cdad519aa380fece0a1c768e205466906bca11f9da49a09c6",
    "lastChange": null,
-   "checked": "2026-12-09T03:09:50+01:00",
+   "checked": "2026-12-09T19:29:52+01:00",
    "lines": {
     "b55e8cf06743": "alt",
     "414c07820e66": "alt",
@@ -6782,7 +6768,7 @@
    "status": "keine freien Wohnungen",
    "hash": "b681d23860954dad19fa07bfcb7c91abd79c6dbc269d74cc13bd9fc1df58bd53",
    "lastChange": "2026-12-09T03:09:53+01:00",
-   "checked": "2026-12-09T03:09:52+01:00",
+   "checked": "2026-12-09T19:29:54+01:00",
    "lines": {
     "115f3f7fb43a": "alt",
     "9d7cffa5dc29": "alt",
@@ -6803,7 +6789,7 @@
    "status": "nichts Passendes",
    "hash": "459b20a1b8d232b0d9d241bdfbb208a6958dee0edfa74a2c6172faecc6228e2d",
    "lastChange": "2026-11-18T18:36:30+01:00",
-   "checked": "2026-12-09T03:09:54+01:00",
+   "checked": "2026-12-09T19:29:56+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6813,7 +6799,7 @@
    "status": "nichts Passendes",
    "hash": "983e189e0d0388826212cbbef042458f3d5a2b4ffe8e90f869cdc9cde99cbabf",
    "lastChange": "2026-11-25T16:00:31+01:00",
-   "checked": "2026-12-09T03:09:56+01:00",
+   "checked": "2026-12-09T19:29:58+01:00",
    "lines": {
     "36ee0105370f": "alt",
     "38a2c9290a51": "2026-11-25T16:00:31+01:00",
@@ -6830,7 +6816,7 @@
    "status": "nichts Passendes",
    "hash": "f87020caf36831b8596d1e1cf3c04f40a3e58bf84ece37dba63368b4f14c9299",
    "lastChange": null,
-   "checked": "2026-12-09T03:09:58+01:00",
+   "checked": "2026-12-09T19:30:00+01:00",
    "lines": {
     "09291ea72cb9": "alt",
     "303e379d0852": "alt"
@@ -6843,7 +6829,7 @@
    "status": "nichts Passendes",
    "hash": "d2b15664c0b9e4f527e5f1174eb0d348e3743bc6c3f894154de470063e5933a5",
    "lastChange": "2026-11-02T02:48:32+01:00",
-   "checked": "2026-12-09T03:10:01+01:00",
+   "checked": "2026-12-09T19:30:05+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6853,7 +6839,7 @@
    "status": "keine freien Wohnungen",
    "hash": "cb50b73a3d5f01ebbba3e6d0325eda36d9e0ece11d0d6e2e638ad27519e8839b",
    "lastChange": "2026-10-15T10:47:43+02:00",
-   "checked": "2026-12-09T03:10:04+01:00",
+   "checked": "2026-12-09T19:30:09+01:00",
    "lines": {
     "98526688aaf1": "alt"
    },
@@ -6865,7 +6851,7 @@
    "status": "nichts Passendes",
    "hash": "e1aece064bf0898450403b1c46afe7984f8f0826b36074bb28afae594bb62105",
    "lastChange": "2026-10-15T10:47:44+02:00",
-   "checked": "2026-12-09T03:10:08+01:00",
+   "checked": "2026-12-09T19:30:14+01:00",
    "lines": {
     "416db05b9778": "alt",
     "43e98d8f625d": "alt",
@@ -6919,7 +6905,7 @@
    "status": "nichts Passendes",
    "hash": "2c0726edecd06723efca08a1260c93a4d402f9a128366589378ae456f17cc7b3",
    "lastChange": "2026-12-08T16:59:39+01:00",
-   "checked": "2026-12-09T03:10:09+01:00",
+   "checked": "2026-12-09T19:30:15+01:00",
    "lines": {
     "aee655773d85": "2026-12-08T16:59:39+01:00",
     "5b8d51684659": "2026-12-08T16:59:39+01:00",
@@ -6940,7 +6926,7 @@
    "status": "nichts Passendes",
    "hash": "190e9b97bb04cfe20d9bae235650fd99f0019bacf45feba5b8c1aecbb612f9d4",
    "lastChange": "2026-10-15T10:47:48+02:00",
-   "checked": "2026-12-09T03:10:12+01:00",
+   "checked": "2026-12-09T19:30:17+01:00",
    "lines": {
     "bdfbc93c8d8b": "alt",
     "89991f82f8bd": "alt",
@@ -6955,7 +6941,7 @@
    "status": "nichts Passendes",
    "hash": "b79d586ee16ec23a9a63eb5276d94fed607b76684f901c0dca70b72e2aa8eabd",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:14+01:00",
+   "checked": "2026-12-09T19:30:19+01:00",
    "lines": {
     "42fb9319af9c": "alt",
     "928f2ee3b43b": "alt",
@@ -6975,7 +6961,7 @@
    "status": "nichts Passendes",
    "hash": "6c72409ed15b9b007157f389755a2dbedfbfc81b77552f8d883d14a881f6bbd5",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:15+01:00",
+   "checked": "2026-12-09T19:30:21+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6985,7 +6971,7 @@
    "status": "nichts Passendes",
    "hash": "213133645dec0e209327058d453c183a4bc0c8ca29e47ed52ee7777c9c8de70d",
    "lastChange": "2026-10-15T10:47:53+02:00",
-   "checked": "2026-12-09T03:10:17+01:00",
+   "checked": "2026-12-09T19:30:23+01:00",
    "lines": {},
    "sizes": []
   },
@@ -6995,7 +6981,7 @@
    "status": "nichts Passendes",
    "hash": "650c8ad0b14dbd03f9363f4f271573b9827de25c22e5b72c05a1a56d0faaa22d",
    "lastChange": "2026-10-15T10:47:56+02:00",
-   "checked": "2026-12-09T03:10:19+01:00",
+   "checked": "2026-12-09T19:30:25+01:00",
    "lines": {
     "6a2ec5383646": "alt",
     "a0332a7ec0a1": "alt",
@@ -7075,7 +7061,7 @@
    "status": "nichts Passendes",
    "hash": "8819d1242d8cdc0a01191c330cb39c63cf4db0afdab13ab63612d20b148b1648",
    "lastChange": "2026-11-02T02:48:51+01:00",
-   "checked": "2026-12-09T03:10:21+01:00",
+   "checked": "2026-12-09T19:30:28+01:00",
    "lines": {
     "1acf48a87205": "alt",
     "1600a8177ef1": "alt",
@@ -7089,7 +7075,7 @@
    "status": "nichts Passendes",
    "hash": "ea451416b2ab0deef1763b264955e921498c243c7f77a1dcd64bc3c9034603a8",
    "lastChange": "2026-10-15T10:48:00+02:00",
-   "checked": "2026-12-09T03:10:23+01:00",
+   "checked": "2026-12-09T19:30:30+01:00",
    "lines": {
     "f61fbad4ef6a": "alt",
     "b3ab77e826ed": "alt"
@@ -7102,7 +7088,7 @@
    "status": "nichts Passendes",
    "hash": "616c7a1b211f3c02955355605e07f8062274f9550693f7f9b54585fba757d846",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:25+01:00",
+   "checked": "2026-12-09T19:30:33+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7112,7 +7098,7 @@
    "status": "keine freien Wohnungen",
    "hash": "1a627bc201303e92d32666c5a65be58de747f781992de75d54ce140b40d59513",
    "lastChange": "2026-11-09T14:58:08+01:00",
-   "checked": "2026-12-09T03:10:27+01:00",
+   "checked": "2026-12-09T19:30:35+01:00",
    "lines": {
     "b597149beca1": "alt",
     "9566eb65fe4a": "alt",
@@ -7130,7 +7116,7 @@
    "status": "keine freien Wohnungen",
    "hash": "4129d43107a2e7ec97e76973a5700f587dadecfaa8a1a2986bebe2ef8971f703",
    "lastChange": "2026-11-18T18:37:08+01:00",
-   "checked": "2026-12-09T03:10:31+01:00",
+   "checked": "2026-12-09T19:30:38+01:00",
    "lines": {
     "4bad2be37bea": "alt",
     "968564fa9867": "alt",
@@ -7142,29 +7128,12 @@
   "https://www.pwg.ch/liegenschaften/zu-vermieten": {
    "name": "PWG",
    "url": "https://www.pwg.ch/liegenschaften/zu-vermieten",
-   "status": "Inserat erkannt",
-   "hash": "4938da931be5e4fc0adaeceba3050cd21dc29b37acb7109d6f80e5e7d0c4e465",
-   "lastChange": "2026-12-09T03:10:35+01:00",
-   "checked": "2026-12-09T03:10:33+01:00",
+   "status": "nichts Passendes",
+   "hash": "0ec6c5784e5ac6be1f687642cf126e4fd0cf49b3fc660c23500a3a3f3ed41739",
+   "lastChange": "2026-12-09T19:30:48+01:00",
+   "checked": "2026-12-09T19:30:46+01:00",
    "lines": {
     "3dad2b21bd98": "alt",
-    "80064a3e8b61": "2026-12-08T03:38:12+01:00",
-    "76f41a500b62": "2026-12-08T03:38:12+01:00",
-    "28b192ec640a": "2026-12-08T03:38:12+01:00",
-    "de8f8f7b2914": "2026-12-04T14:59:33+01:00",
-    "24d1c3980c49": "2026-12-08T03:38:12+01:00",
-    "974108fd6408": "2026-12-08T03:38:12+01:00",
-    "cc637f944b5d": "2026-12-08T03:38:12+01:00",
-    "8f3d67f990c9": "2026-12-08T03:38:12+01:00",
-    "c8d9583bf079": "2026-12-08T03:38:12+01:00",
-    "11f718ad83f4": "2026-12-08T03:38:12+01:00",
-    "3b3ea5cfdbbe": "2026-12-08T03:38:12+01:00",
-    "0d58836782f6": "2026-12-08T03:38:12+01:00",
-    "0b30bc983bde": "2026-12-08T03:38:12+01:00",
-    "0bdd3c05b481": "2026-12-08T03:38:12+01:00",
-    "abbed112e7e0": "2026-12-08T03:38:12+01:00",
-    "634f82c988cb": "2026-12-08T03:38:12+01:00",
-    "cca474ac15eb": "2026-12-08T03:38:12+01:00",
     "cdc1ddea5f6c": "2026-12-08T17:00:07+01:00",
     "87424c504c83": "2026-12-08T17:00:07+01:00",
     "dd2f4c3dfaad": "2026-12-08T17:00:07+01:00",
@@ -7250,9 +7219,7 @@
     "bdf472a36c6e": "alt",
     "c1ddcad016c1": "alt"
    },
-   "sizes": [
-    "4.5-Zimmer"
-   ]
+   "sizes": []
   },
   "https://www.genossenschaft-rueegg.ch": {
    "name": "Rüegg",
@@ -7260,7 +7227,7 @@
    "status": "nichts Passendes",
    "hash": "497988e7da5c39b2fef435646a0edd0d4ff0a52a2243247cb921e4ec26415c24",
    "lastChange": "2026-10-15T10:48:14+02:00",
-   "checked": "2026-12-09T03:10:36+01:00",
+   "checked": "2026-12-09T19:30:49+01:00",
    "lines": {
     "9bb5a7b44c1c": "alt",
     "5186e153105e": "alt",
@@ -7274,7 +7241,7 @@
    "status": "nichts Passendes",
    "hash": "3dc22fc022a5b0ae71a0b67490f617139285080f897753d0402e57c8da4efade",
    "lastChange": "2026-12-08T17:00:13+01:00",
-   "checked": "2026-12-09T03:10:37+01:00",
+   "checked": "2026-12-09T19:30:51+01:00",
    "lines": {
     "da26953333b9": "alt",
     "6d9cb91e99e6": "2026-12-08T17:00:13+01:00"
@@ -7287,7 +7254,7 @@
    "status": "keine freien Wohnungen",
    "hash": "d7270cfa3b028a43e41210af650b8d89059d1ac7c93b4ace487fa0d9588432d8",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:41+01:00",
+   "checked": "2026-12-09T19:30:55+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7297,19 +7264,18 @@
    "status": "keine freien Wohnungen",
    "hash": "1e25b7f55279ae64c8717bbc4c738f315be982539175393dc56db2a6143ffa29",
    "lastChange": "2026-12-02T23:08:08+01:00",
-   "checked": "2026-12-09T03:10:43+01:00",
+   "checked": "2026-12-09T19:30:58+01:00",
    "lines": {},
    "sizes": []
   },
   "https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html": {
    "name": "Stadt Zürich",
    "url": "https://www.stadt-zuerich.ch/de/lebenslagen/wohnen/freie-wohnungen.html",
-   "status": "nichts Passendes",
-   "hash": "3c28fc261e4c71b4d1c3fb6659147d6a058a6fa74232d70265cd79ee33130c80",
+   "status": "Fehler",
+   "hash": null,
    "lastChange": "2026-11-10T18:31:50+01:00",
-   "checked": "2026-12-09T03:10:45+01:00",
-   "lines": {},
-   "sizes": []
+   "checked": "2026-12-09T19:31:01+01:00",
+   "error": "ConnectTimeout"
   },
   "https://aporta-stiftung.ch/liegenschaften/wohnungsbewerbung": {
    "name": "à Porta-Stiftung",
@@ -7317,7 +7283,7 @@
    "status": "nichts Passendes",
    "hash": "77bed935f9349901963ee4df16014c7a6741308995e09e0eda4fd801b88145f0",
    "lastChange": "2026-10-29T18:32:52+01:00",
-   "checked": "2026-12-09T03:10:47+01:00",
+   "checked": "2026-12-09T19:32:20+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7327,7 +7293,7 @@
    "status": "nichts Passendes",
    "hash": "399d90dff8a8da4e40848957a50d6eed54150633f037c48888fd94d497becfb2",
    "lastChange": "2026-10-15T10:49:49+02:00",
-   "checked": "2026-12-09T03:10:49+01:00",
+   "checked": "2026-12-09T19:32:22+01:00",
    "lines": {
     "7c72d5ab7657": "alt",
     "f8b6e31c6803": "alt",
@@ -7346,7 +7312,7 @@
    "status": "nichts Passendes",
    "hash": "a9be77443b99728cecf5205a704e59e8710d68044f01727f30f07e191a864cf2",
    "lastChange": "2026-11-09T22:35:57+01:00",
-   "checked": "2026-12-09T03:10:52+01:00",
+   "checked": "2026-12-09T19:32:25+01:00",
    "lines": {
     "a8613b8ae1bf": "alt",
     "101bed6556f4": "alt"
@@ -7359,7 +7325,7 @@
    "status": "nichts Passendes",
    "hash": "522fc368e0bc6d70483168bbb31019652b4ec6b79d3d01ac075f0f7c4a1df6c1",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:54+01:00",
+   "checked": "2026-12-09T19:32:28+01:00",
    "lines": {
     "ddc5cae5fc95": "alt"
    },
@@ -7371,7 +7337,7 @@
    "status": "keine freien Wohnungen",
    "hash": "bd0ce26fd5f247b9593571c1174b016a71addaa1a3c0fb334be05710b476698c",
    "lastChange": null,
-   "checked": "2026-12-09T03:10:57+01:00",
+   "checked": "2026-12-09T19:32:31+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7381,7 +7347,7 @@
    "status": "keine freien Wohnungen",
    "hash": "f0790317fa36a8733783af4451330826964ffdcfaab693af1da0ca9284ee5636",
    "lastChange": "2026-11-04T14:53:57+01:00",
-   "checked": "2026-12-09T03:11:00+01:00",
+   "checked": "2026-12-09T19:32:34+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7391,7 +7357,7 @@
    "status": "nichts Passendes",
    "hash": "e12e7fffafac1400feed5e1cae604c7b1ee2459a8d609cff3c631d49bafc6353",
    "lastChange": "2026-10-15T10:50:01+02:00",
-   "checked": "2026-12-09T03:11:02+01:00",
+   "checked": "2026-12-09T19:32:36+01:00",
    "lines": {
     "c3f4552160b0": "alt",
     "1bd1dace7fc3": "alt",
@@ -7413,7 +7379,7 @@
    "status": "nichts Passendes",
    "hash": "0c4bd8920c18776d373221b2a71dbb2ed8d7c89936f5d9975f1efbdd7cde2ca1",
    "lastChange": "2026-10-15T10:50:04+02:00",
-   "checked": "2026-12-09T03:11:05+01:00",
+   "checked": "2026-12-09T19:32:39+01:00",
    "lines": {
     "01592d51db5a": "alt",
     "7428478ce45a": "alt",
@@ -7440,7 +7406,7 @@
    "status": "Fehler",
    "hash": null,
    "lastChange": "2026-10-15T10:50:06+02:00",
-   "checked": "2026-12-09T03:11:08+01:00",
+   "checked": "2026-12-09T19:32:42+01:00",
    "error": "HTTPError"
   },
   "https://www.zumkorn.ch/freie-objekte": {
@@ -7449,7 +7415,7 @@
    "status": "nichts Passendes",
    "hash": "a6a5db6ddbc66a09b1c58c14948a7aa90ecc0acb7f1567be9fda45cf7923d9de",
    "lastChange": null,
-   "checked": "2026-12-09T03:11:12+01:00",
+   "checked": "2026-12-09T19:32:46+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7459,7 +7425,7 @@
    "status": "keine freien Wohnungen",
    "hash": "e95fa418b8581261cd07e7a97dc9ab45826de3c125d392386bb2dbf45ec1810f",
    "lastChange": "2026-10-21T11:20:06+02:00",
-   "checked": "2026-12-09T03:11:14+01:00",
+   "checked": "2026-12-09T19:32:49+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7469,7 +7435,7 @@
    "status": "nichts Passendes",
    "hash": "c5307ff426a77eea6915e4b44868df30acd293dd1a5f08a5a6268dd69844b3a9",
    "lastChange": null,
-   "checked": "2026-12-09T03:11:16+01:00",
+   "checked": "2026-12-09T19:32:52+01:00",
    "lines": {
     "3d463ac1e131": "alt",
     "c1b3757e0177": "alt",
@@ -7495,7 +7461,7 @@
    "status": "nichts Passendes",
    "hash": "e1da0ba3eb5cffc34ff64300ed4ba70389919cd9c8b95ed7482042a883221e61",
    "lastChange": null,
-   "checked": "2026-12-09T03:11:19+01:00",
+   "checked": "2026-12-09T19:32:56+01:00",
    "lines": {
     "90a59aeb15ce": "alt",
     "d25353ea7b20": "alt",
@@ -7530,7 +7496,7 @@
    "status": "nichts Passendes",
    "hash": "5bf4a21b83f756691b3c8cd78cf34aaee4dc86e031864caab1c35ed3415c07e9",
    "lastChange": "2026-12-05T00:34:58+01:00",
-   "checked": "2026-12-09T03:11:21+01:00",
+   "checked": "2026-12-09T19:32:59+01:00",
    "lines": {
     "cb79bc95fac5": "alt",
     "44d9e374b9e7": "alt",
@@ -7558,7 +7524,7 @@
    "status": "keine freien Wohnungen",
    "hash": "36de5049a75b8fd1ee565ef591d76b12f2afd0da73495d207103779130e4f58c",
    "lastChange": "2026-10-15T10:50:21+02:00",
-   "checked": "2026-12-09T03:11:23+01:00",
+   "checked": "2026-12-09T19:33:01+01:00",
    "lines": {
     "5dca340a4214": "alt",
     "1191ea9aee22": "alt",
@@ -7582,7 +7548,7 @@
    "status": "nichts Passendes",
    "hash": "2d898a4b0714ab131a0aec0125da82dd5464ea968ade6be2b73561fdc4170cef",
    "lastChange": "2026-11-02T02:49:55+01:00",
-   "checked": "2026-12-09T03:11:25+01:00",
+   "checked": "2026-12-09T19:33:03+01:00",
    "lines": {
     "aca8205858e4": "alt"
    },
@@ -7594,7 +7560,7 @@
    "status": "nichts Passendes",
    "hash": "6854aec56012720162a158e337e0dc6ca498ff85d507da44754af5ad57d5274f",
    "lastChange": "2026-10-15T10:50:24+02:00",
-   "checked": "2026-12-09T03:11:27+01:00",
+   "checked": "2026-12-09T19:33:05+01:00",
    "lines": {
     "dd8c58fea0d9": "alt",
     "49ecb93dcbcf": "alt",
@@ -7609,9 +7575,9 @@
    "name": "ASIG",
    "url": "https://www.asig-wohnen.ch/",
    "status": "nichts Passendes",
-   "hash": "b5cd379fac5d528668f0a19838567582c0a3051d4dcac8b0444ee5866399af75",
-   "lastChange": "2026-12-08T03:39:14+01:00",
-   "checked": "2026-12-09T03:11:29+01:00",
+   "hash": "cf8512f270baca41b1d9c2712cb5f91fdf637a5af01cd9380b26f2f7d091c1a6",
+   "lastChange": "2026-12-09T19:33:08+01:00",
+   "checked": "2026-12-09T19:33:07+01:00",
    "lines": {
     "2852dee541ae": "alt",
     "3cf2e7b1319b": "alt",
@@ -7621,12 +7587,12 @@
     "3ac70798ca54": "2026-11-30T10:04:36+01:00",
     "4a14115554f9": "2026-12-04T02:32:39+01:00",
     "3d874a113a26": "2026-12-04T02:32:39+01:00",
+    "c3e88b456c54": "2026-12-09T19:33:08+01:00",
     "8ed596c3a8cf": "2026-12-05T18:33:04+01:00",
     "e8ff50ab18bf": "2026-12-05T18:33:04+01:00",
     "7b522bc35183": "2026-12-05T18:33:04+01:00",
     "a824f2a682ed": "2026-12-06T15:01:11+01:00",
-    "5abab6bc82f0": "2026-12-08T03:39:14+01:00",
-    "babc4c922366": "2026-12-08T03:39:14+01:00"
+    "3b7074a86d1e": "2026-12-09T19:33:08+01:00"
    },
    "sizes": []
   },
@@ -7636,7 +7602,7 @@
    "status": "nichts Passendes",
    "hash": "d5453633ce434843064f93b458ad0adae9b6fd158c2ae193a8837f5943f6b9c9",
    "lastChange": "2026-12-08T17:01:11+01:00",
-   "checked": "2026-12-09T03:11:31+01:00",
+   "checked": "2026-12-09T19:33:09+01:00",
    "lines": {
     "41c327f44ffe": "alt",
     "f75bdbe98717": "alt",
@@ -7656,7 +7622,7 @@
    "status": "keine freien Wohnungen",
    "hash": "8b2b008c674ed5c2037239a8375c85cbf05c7e5a62d0073673ae9ad32d73b394",
    "lastChange": "2026-10-21T23:22:57+02:00",
-   "checked": "2026-12-09T03:11:34+01:00",
+   "checked": "2026-12-09T19:33:12+01:00",
    "lines": {
     "265602fc7143": "alt"
    },
@@ -7668,7 +7634,7 @@
    "status": "nichts Passendes",
    "hash": "51967b15d869a193284a88c61e00623883eb2e4735e62e5af0f4282ef5d5f2ce",
    "lastChange": "2026-10-20T11:18:40+02:00",
-   "checked": "2026-12-09T03:11:36+01:00",
+   "checked": "2026-12-09T19:33:15+01:00",
    "lines": {
     "57ed92b8fc1c": "alt",
     "932e786d38e4": "alt",
@@ -7682,7 +7648,7 @@
    "status": "nichts Passendes",
    "hash": "0656a3139baed03a66fad8d4b05842968edb2658b9a5d2295b53b13508d26852",
    "lastChange": null,
-   "checked": "2026-12-09T03:11:41+01:00",
+   "checked": "2026-12-09T19:33:19+01:00",
    "lines": {
     "339bc6b28664": "alt",
     "c18655e1116f": "alt",
@@ -7698,7 +7664,7 @@
    "status": "nichts Passendes",
    "hash": "892ba5c5e2afd1538370bf547b6e2ec440e009cedd0c9c55f6c44959eb6fafde",
    "lastChange": "2026-11-04T14:54:44+01:00",
-   "checked": "2026-12-09T03:11:42+01:00",
+   "checked": "2026-12-09T19:33:21+01:00",
    "lines": {
     "36ba843664fd": "2026-10-28T10:34:27+01:00",
     "595acbadedf3": "2026-10-28T10:34:27+01:00",
@@ -7730,7 +7696,7 @@
    "status": "nichts Passendes",
    "hash": "c78019746416daa9a742f7ca8714c1a4fd85d3ad3ee4f8918ff4a6f7e8672bdf",
    "lastChange": "2026-11-02T18:40:15+01:00",
-   "checked": "2026-12-09T03:11:45+01:00",
+   "checked": "2026-12-09T19:33:24+01:00",
    "lines": {
     "b795be18a3eb": "2026-11-02T18:40:15+01:00",
     "6560e063fbd0": "alt"
@@ -7743,7 +7709,7 @@
    "status": "nichts Passendes",
    "hash": "cbb3a058c9af86d8f73eebcca9151a341af26b12e7381f1dee857ef92a3f23a6",
    "lastChange": "2026-12-08T17:01:30+01:00",
-   "checked": "2026-12-09T03:11:48+01:00",
+   "checked": "2026-12-09T19:33:27+01:00",
    "lines": {
     "710d218275dd": "2026-12-08T17:01:30+01:00",
     "fad0e19fbf30": "alt",
@@ -7773,7 +7739,7 @@
    "status": "nichts Passendes",
    "hash": "e10c0877baae1a01b960579442832c027a11f875d660b24ea20092d7181dface",
    "lastChange": "2026-10-15T10:50:53+02:00",
-   "checked": "2026-12-09T03:11:51+01:00",
+   "checked": "2026-12-09T19:33:32+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7783,7 +7749,7 @@
    "status": "gesperrt",
    "hash": null,
    "lastChange": null,
-   "checked": "2026-12-09T03:11:53+01:00",
+   "checked": "2026-12-09T19:33:34+01:00",
    "error": "robots.txt erlaubt keinen automatischen Abruf"
   },
   "https://wsgz.ch/de/": {
@@ -7792,7 +7758,7 @@
    "status": "nichts Passendes",
    "hash": "b223145f6be194f4faf994320e4ea468990ebb23a3f20b183da9d9d1050a0690",
    "lastChange": "2026-10-15T10:50:55+02:00",
-   "checked": "2026-12-09T03:11:53+01:00",
+   "checked": "2026-12-09T19:33:35+01:00",
    "lines": {
     "51b83111b4af": "alt",
     "7de87a3723c9": "alt",
@@ -7810,7 +7776,7 @@
    "status": "nichts Passendes",
    "hash": "9c99e8c20796437c0b7a2a535c2c12eab9d92d4ce2089ef89e5d4333cef74de9",
    "lastChange": "2026-12-07T10:01:52+01:00",
-   "checked": "2026-12-09T03:11:55+01:00",
+   "checked": "2026-12-09T19:33:37+01:00",
    "lines": {
     "1164944f7db8": "2026-12-04T02:33:06+01:00",
     "2465d8fc3e45": "2026-12-07T10:01:52+01:00",
@@ -7824,7 +7790,7 @@
    "status": "nichts Passendes",
    "hash": "7601ea6886a7e95fdf229290a8174f59ad20268f1d445a32c6f195375b556aea",
    "lastChange": null,
-   "checked": "2026-12-09T03:11:57+01:00",
+   "checked": "2026-12-09T19:33:42+01:00",
    "lines": {},
    "sizes": []
   },
@@ -7834,7 +7800,7 @@
    "status": "nichts Passendes",
    "hash": "ef3f0cf23cca57aa581c08aa28577bace6af945e6ecc8d4679478fcad22354b6",
    "lastChange": "2026-12-06T02:57:43+01:00",
-   "checked": "2026-12-09T03:11:59+01:00",
+   "checked": "2026-12-09T19:33:44+01:00",
    "lines": {
     "1378866bb13f": "alt",
     "c11df6257386": "2026-11-26T23:00:13+01:00",
@@ -7844,22 +7810,6 @@
   }
  },
  "runs": [
-  {
-   "at": "2026-11-24T06:03:34+01:00",
-   "ok": [
-    "Flatfox",
-    "ImmoStreet",
-    "alle-immobilien",
-    "RealAdvisor",
-    "immobilier.ch",
-    "Ron Orp",
-    "Genossenschaften"
-   ],
-   "failed": [
-    "Genossenschaften nicht lesbar: Zentralstrasse, Zürich 2 (BGZ2)"
-   ],
-   "new": 0
-  },
   {
    "at": "2026-11-24T20:47:12+01:00",
    "ok": [
@@ -8323,6 +8273,22 @@
     "Genossenschaften nicht lesbar: BEP, Zentralstrasse, Zürich 2 (BGZ2)"
    ],
    "new": 1
+  },
+  {
+   "at": "2026-12-09T19:33:46+01:00",
+   "ok": [
+    "Flatfox",
+    "RealAdvisor",
+    "immobilier.ch",
+    "Ron Orp",
+    "Genossenschaften"
+   ],
+   "failed": [
+    "ImmoStreet: Website blockiert (HTTP 403)",
+    "alle-immobilien: Website blockiert (HTTP 403)",
+    "Genossenschaften nicht lesbar: BEP, Stadt Zürich, Zentralstrasse, Zürich 2 (BGZ2)"
+   ],
+   "new": 3
   }
  ],
  "flatfoxSkip": [
@@ -8471,6 +8437,7 @@
   86559105,
   86561218,
   86561234,
+  86568078,
   86576655,
   86579109,
   86579297,
@@ -8496,7 +8463,8 @@
   86610037,
   86616110,
   86618030,
-  86618201
+  86618201,
+  86622336
  ],
  "geocache": {
   "address:Georg-Kempf-Strasse 20 8046 Zürich": [
@@ -9574,6 +9542,7 @@
   "v3:https://realadvisor.ch/de/mieten/wohnung/100-leutschenbachstrasse-8050-zurich-8VBJ-O2G9": "",
   "v3:https://realadvisor.ch/de/mieten/wohnung/8005-zurich-NAG4-NM4X": "",
   "v3:https://realadvisor.ch/de/mieten/wohnung/69-caspar-wust-strasse-8052-zurich-7JPL-M7RE": "",
-  "v3:https://realadvisor.ch/de/mieten/wohnung/8053-zurich-B62R-LPXP": ""
+  "v3:https://realadvisor.ch/de/mieten/wohnung/8053-zurich-B62R-LPXP": "",
+  "v3:https://realadvisor.ch/de/mieten/wohnung/8055-zurich-VBG4-E79R": "…CHF gegen bis zu 1200 CHF Leider ist die Wohnung befristet, aber frühestens 2030 (es könnte länger sein)&quo…"
  }
 }
